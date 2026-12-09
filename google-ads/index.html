@@ -20,22 +20,117 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/assets/site-header.css"/>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Service","name":"Analiza konta Google Ads i zarządzanie kampaniami","serviceType":"Google Ads management","provider":{"@type":"Organization","name":"Analytics 4","url":"https://analytics4.online/","logo":"https://analytics4.online/assets/logo-analytics4.png","address":{"@type":"PostalAddress","addressLocality":"Kraków","addressCountry":"PL"},"telephone":"+48730031161","email":"magda@analytics4.online"},"areaServed":["PL","IT","EU"],"url":"https://analytics4.online/google-ads/","description":"Analiza konta Google Ads, audyt kampanii Search, Shopping i Performance Max, zarządzanie ROAS i CPA."}
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://analytics4.online/google-ads/#webpage",
+  "url": "https://analytics4.online/google-ads/",
+  "name": "Analiza konta Google Ads i zarządzanie kampaniami",
+  "description": "Audyt i zarządzanie kampaniami Search, Shopping, Performance Max. ROAS, CPA, tracking konwersji.",
+  "inLanguage": "pl",
+  "isPartOf": {"@type": "WebSite", "name": "Analytics 4", "url": "https://analytics4.online/"},
+  "about": {"@type": "Service", "name": "Google Ads management"},
+  "primaryImageOfPage": "https://analytics4.online/assets/logo-analytics4.png",
+  "breadcrumb": {"@id": "https://analytics4.online/google-ads/#breadcrumb"}
+}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Co obejmuje analiza konta Google Ads?","acceptedAnswer":{"@type":"Answer","text":"Strukturę kampanii, jakość słów kluczowych, strategie bidowania, tracking konwersji, feed Merchant Center i nakładanie się kampanii. Wynikiem jest plan działań i KPI na 90 dni."}},
-{"@type":"Question","name":"Ile trwa audyt konta Google Ads?","acceptedAnswer":{"@type":"Answer","text":"Zwykle 3–7 dni roboczych w zależności od wielkości konta i liczby kampanii."}},
-{"@type":"Question","name":"Czy audyt jest płatny?","acceptedAnswer":{"@type":"Answer","text":"Pierwsza diagnostyka i konsultacja są bezpłatne. Pełny audyt z planem 90 dni wyceniamy indywidualnie."}},
-{"@type":"Question","name":"Jakie typy kampanii prowadzicie?","acceptedAnswer":{"@type":"Answer","text":"Search, Shopping, Performance Max, Display i remarketing. Fokus na ROAS, CPA i LTV."}},
-{"@type":"Question","name":"Czy integrujecie Google Ads z GA4?","acceptedAnswer":{"@type":"Answer","text":"Tak. Łączymy konwersje GA4 z kontem Ads, w tym Enhanced Conversions i Consent Mode V2, żeby Smart Bidding miał czyste sygnały."}}
-]}
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://analytics4.online/#organization",
+  "name": "Analytics 4",
+  "url": "https://analytics4.online/",
+  "logo": "https://analytics4.online/assets/logo-analytics4.png",
+  "image": "https://analytics4.online/assets/logo-analytics4.png",
+  "description": "Agencja Google Ads, GA4 i Merchant Center z Krakowa. Ex-Googlers.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Kraków",
+    "addressCountry": "PL"
+  },
+  "telephone": "+48730031161",
+  "email": "magda@analytics4.online",
+  "areaServed": ["PL", "IT", "EU"],
+  "sameAs": ["https://analytics4.online/"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Usługi Google",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Google Ads"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Google Analytics 4"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Google Merchant Center"}}
+    ]
+  }
+}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-{"@type":"ListItem","position":1,"name":"Strona główna","item":"https://analytics4.online/"},
-{"@type":"ListItem","position":2,"name":"Google Ads","item":"https://analytics4.online/google-ads/"}
-]}
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://analytics4.online/google-ads/#service",
+  "name": "Analiza konta Google Ads i zarządzanie kampaniami",
+  "serviceType": "Google Ads management",
+  "provider": {"@id": "https://analytics4.online/#organization"},
+  "areaServed": ["PL", "IT", "EU"],
+  "url": "https://analytics4.online/google-ads/",
+  "description": "Analiza konta Google Ads, audyt kampanii Search, Shopping i Performance Max, zarządzanie ROAS i CPA. Bezpłatna diagnostyka.",
+  "offers": {
+    "@type": "Offer",
+    "description": "Bezpłatna diagnostyka konta + pełny audyt z planem 90 dni",
+    "availability": "https://schema.org/InStock"
+  },
+  "audience": {"@type": "Audience", "audienceType": "E-commerce and B2B businesses"},
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Typy kampanii",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Search"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Shopping"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Performance Max"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Display i remarketing"}}
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Jak przeprowadzamy audyt konta Google Ads",
+  "description": "Proces audytu i optymalizacji konta Google Ads w Analytics 4.",
+  "step": [
+    {"@type": "HowToStep", "position": 1, "name": "Analiza struktury", "text": "Sprawdzamy strukturę kampanii, grupy reklam i słowa kluczowe."},
+    {"@type": "HowToStep", "position": 2, "name": "Tracking i konwersje", "text": "Weryfikujemy GA4, Enhanced Conversions i Consent Mode V2."},
+    {"@type": "HowToStep", "position": 3, "name": "Feed Merchant Center", "text": "Dla e-commerce sprawdzamy jakość feedu produktów."},
+    {"@type": "HowToStep", "position": 4, "name": "Strategia stawek", "text": "Analizujemy Target CPA, Target ROAS i Maximize Conversions."},
+    {"@type": "HowToStep", "position": 5, "name": "Plan 90 dni", "text": "Dostarczamy plan działań i KPI."}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Co obejmuje analiza konta Google Ads?", "acceptedAnswer": {"@type": "Answer", "text": "Strukturę kampanii, jakość słów kluczowych, strategie bidowania, tracking konwersji, feed Merchant Center i nakładanie się kampanii. Wynikiem jest plan działań i KPI na 90 dni."}},
+    {"@type": "Question", "name": "Ile trwa audyt konta Google Ads?", "acceptedAnswer": {"@type": "Answer", "text": "Zwykle 3–7 dni roboczych w zależności od wielkości konta i liczby kampanii."}},
+    {"@type": "Question", "name": "Czy audyt jest płatny?", "acceptedAnswer": {"@type": "Answer", "text": "Pierwsza diagnostyka i konsultacja są bezpłatne. Pełny audyt z planem 90 dni wyceniamy indywidualnie."}},
+    {"@type": "Question", "name": "Jakie typy kampanii prowadzicie?", "acceptedAnswer": {"@type": "Answer", "text": "Search, Shopping, Performance Max, Display i remarketing. Fokus na ROAS, CPA i LTV."}},
+    {"@type": "Question", "name": "Czy integrujecie Google Ads z GA4?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Łączymy konwersje GA4 z kontem Ads, w tym Enhanced Conversions i Consent Mode V2, żeby Smart Bidding miał czyste sygnały."}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://analytics4.online/google-ads/#breadcrumb",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://analytics4.online/"},
+    {"@type": "ListItem", "position": 2, "name": "Google Ads", "item": "https://analytics4.online/google-ads/"}
+  ]
+}
 </script>
 <style>
 body{font-family:Inter,system-ui,sans-serif;margin:0;background:#fff;color:#0a0a0a;line-height:1.7}
