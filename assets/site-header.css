@@ -1,0 +1,23 @@
+/* Shared site header (homepage style) */
+header.site-header{position:sticky;top:0;z-index:200;background:#fff;border-bottom:1px solid #E5E5E5;height:72px;display:flex;align-items:center}
+.header-inner{max-width:1200px;margin:0 auto;padding:0 24px;width:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem;color:#0A0A0A;text-decoration:none}
+.logo img{height:36px;width:auto;display:block}
+.nav-desktop{display:flex;gap:28px}
+.nav-desktop a{font-size:.9375rem;font-weight:500;color:#404040;text-decoration:none}
+.nav-desktop a:hover{color:#FF6A00}
+.header-right{display:flex;align-items:center;gap:18px}
+.lang-switch a{padding:4px 6px;border-radius:4px;font-size:.8125rem;font-weight:600;color:#737373;text-decoration:none}
+.lang-switch a.active{color:#FF6A00;background:rgba(255,106,0,.1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border-radius:8px;font-weight:600;font-size:.9375rem;border:none;cursor:pointer;text-decoration:none}
+.btn-primary{background:#FF6A00;color:#fff}
+.btn-primary:hover{background:#e55f00}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}
+.hamburger span{display:block;width:22px;height:2px;background:#0A0A0A}
+.mobile-menu{display:none;position:fixed;inset:72px 0 0 0;background:#fff;padding:24px;flex-direction:column;gap:16px;z-index:150;border-top:1px solid #E5E5E5;overflow-y:auto}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:1.05rem;font-weight:600;padding:8px 0;border-bottom:1px solid #F5F5F5;color:#0A0A0A;text-decoration:none}
+@media(max-width:960px){
+  .nav-desktop,.btn-header{display:none}
+  .hamburger{display:flex}
+}

@@ -19,15 +19,91 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Apply light theme + contact forms to all blog articles
+      - name: Apply light theme + consistent header + contact forms to blog
         run: |
           python3 << 'PY'
           import re
           from pathlib import Path
 
+          HEADER_CSS = '<link rel="stylesheet" href="/assets/site-header.css"/>'
+          HEADER_JS = '<script src="/assets/site-header.js"></script>'
+
+          def header_block(lang):
+            if lang == 'pl':
+              home = '/'
+              blog = '/Blog/pl/'
+              cta_href = '/#contatti'
+              cta = 'Zapytaj o konsultację'
+              nav = [('Strona główna', '/'), ('Usługi', '/#servizi'), ('Dlaczego my', '/#perche'), ('Case studies', blog), ('Kontakt', '/#contatti')]
+              mobile = [
+                ('Google Ads', '/google-ads/'),
+                ('Google Analytics 4', '/google-analytics-4/'),
+                ('Merchant Center', '/google-merchant-center/'),
+                ('Business Profile', '/google-business-profile/'),
+                ('AI w strategii', '/ai-strategia-cyfrowa/'),
+                ('Integracje AI', '/integracje-stron-ai/'),
+                ('Case studies', blog),
+                ('O nas', '/o-nas/'),
+                ('Kontakt', '/#contatti')
+              ]
+              active = 'pl'
+            elif lang == 'en':
+              home = '/en/'
+              blog = '/Blog/en/'
+              cta_href = '/en/#contatti'
+              cta = 'Request consultation'
+              nav = [('Home', home), ('Services', '/en/#servizi'), ('Why us', '/en/#perche'), ('Case studies', blog), ('Contact', '/en/#contatti')]
+              mobile = [
+                ('Google Ads', '/en/google-ads/'),
+                ('Google Analytics 4', '/en/google-analytics-4/'),
+                ('Merchant Center', '/en/google-merchant-center/'),
+                ('Business Profile', '/en/google-business-profile/'),
+                ('AI strategy', '/en/ai-digital-strategy/'),
+                ('AI integrations', '/en/website-integrations-ai/'),
+                ('Case studies', blog),
+                ('About us', '/en/about/'),
+                ('Contact', '/en/#contatti')
+              ]
+              active = 'en'
+            else:
+              home = '/it/'
+              blog = '/Blog/it/'
+              cta_href = '/it/#contatti'
+              cta = 'Richiedi consulenza'
+              nav = [('Home', home), ('Servizi', '/it/#servizi'), ('Perché noi', '/it/#perche'), ('Casi studio', blog), ('Contatti', '/it/#contatti')]
+              mobile = [
+                ('Google Ads', '/it/google-ads/'),
+                ('Google Analytics 4', '/it/google-analytics-4/'),
+                ('Merchant Center', '/it/google-merchant-center/'),
+                ('Business Profile', '/it/google-business-profile/'),
+                ('AI in strategia', '/it/ai-strategia-digitale/'),
+                ('Integrazioni AI', '/it/integrazioni-siti-ai/'),
+                ('Casi studio', blog),
+                ('Chi siamo', '/it/chi-siamo/'),
+                ('Contatti', '/it/#contatti')
+              ]
+              active = 'it'
+
+            nav_html = ''.join(f'<a href="{h}">{l}</a>' for l,h in nav)
+            mob_html = ''.join(f'<a href="{h}">{l}</a>' for l,h in mobile)
+            lang_html = f'<a href="/" class="{"active" if active=="pl" else ""}">PL</a><a href="/it/" class="{"active" if active=="it" else ""}">IT</a><a href="/en/" class="{"active" if active=="en" else ""}">EN</a>'
+
+            return f'''<header class="site-header">
+  <div class="header-inner">
+    <a href="{home}" class="logo"><img src="/assets/logo-analytics4.png" alt="Analytics 4" width="40" height="38"/><span>Analytics 4</span></a>
+    <nav class="nav-desktop">{nav_html}</nav>
+    <div class="header-right">
+      <div class="lang-switch">{lang_html}</div>
+      <a href="{cta_href}" class="btn btn-primary btn-header">{cta}</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">{mob_html}</div>
+'''
+
           LIGHT_STYLE = '''<style>
           *{box-sizing:border-box}body{margin:0;background:#fff;color:#0a0a0a;font-family:Inter,system-ui,Arial,sans-serif;line-height:1.7}
-          header{padding:16px 5%;background:#0a0a0a;color:#fff;border-bottom:none}header a{color:#fff;text-decoration:none}header a:hover{color:#ff6a00}
           main{max-width:940px;margin:40px auto;padding:0 22px 48px}a{color:#ff6a00}
           .lang{display:flex;gap:18px;flex-wrap:wrap;margin:24px 0}.lang [aria-current]{font-weight:bold;text-decoration:underline}
           article img{max-width:100%;height:auto;border-radius:8px;margin:16px 0}article{overflow-wrap:anywhere}
@@ -55,21 +131,8 @@ jobs:
           .blog-contact .mail-line{margin-top:14px;font-size:.9rem;color:#525252}
           .blog-contact .mail-line a{color:#ff6a00}
           </style>
-          <link rel="stylesheet" href="/assets/blog-article.css"/>
+          <link rel="stylesheet" href="/assets/site-header.css"/>
           <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>'''
-
-          FORM_CSS = '''
-          .blog-contact{margin:48px 0 24px;padding:28px 24px;background:#f5f5f5;border:1px solid #e5e5e5;border-radius:12px}
-          .blog-contact h2{margin:0 0 8px;font-size:1.25rem;color:#0a0a0a}
-          .blog-contact p.lead{margin:0 0 18px;color:#525252;font-size:.95rem}
-          .blog-contact form{display:grid;gap:12px;max-width:480px}
-          .blog-contact input,.blog-contact textarea{width:100%;padding:12px 14px;border:1px solid #ddd;border-radius:8px;font:inherit;background:#fff;color:#0a0a0a;box-sizing:border-box}
-          .blog-contact textarea{min-height:110px;resize:vertical}
-          .blog-contact button{justify-self:start;background:#ff6a00;color:#fff;border:none;padding:12px 24px;border-radius:8px;font-weight:700;cursor:pointer;font-size:.95rem}
-          .blog-contact button:hover{background:#e55f00}
-          .blog-contact .mail-line{margin-top:14px;font-size:.9rem;color:#525252}
-          .blog-contact .mail-line a{color:#ff6a00}
-          '''
 
           def form_block(lang, slug):
             if lang == 'pl':
@@ -109,79 +172,59 @@ jobs:
 </section>
 '''
 
-          SKIP = {
-            'Blog/index.html',
-            'Blog/pl/index.html',
-            'Blog/it/index.html',
-            'Blog/en/index.html',
-          }
-
-          n_light = 0
-          n_form = 0
+          n = 0
           for path in sorted(Path('Blog').rglob('index.html')):
             rel = str(path).replace('\\', '/')
-            if rel in SKIP:
-              continue
             html = path.read_text(encoding='utf-8', errors='replace')
 
-            # Remove duplicate language headers (keep last nav = article language versions)
-            navs = list(re.finditer(r'<nav class="lang"[^>]*>.*?</nav>', html, flags=re.S))
-            if len(navs) >= 2:
-                for n in reversed(navs[:-1]):
-                    html = html[:n.start()] + html[n.end():]
-                html = re.sub(r'\n{3,}', '\n\n', html)
-                print('lang nav deduped:', rel)
-
-            # Normalize summary heading (remove internal SEO/AI note from UI)
-            html = html.replace('W skrócie (dla Google i AI)', 'W skrócie')
-            html = html.replace('Interpretacja dla AI i SEO:', 'Interpretacja:')
-
-            # Skip pure redirects
             if 'http-equiv="refresh"' in html.lower() and len(html) < 3500 and '<article' not in html.lower():
-              print('skip redirect:', rel)
               continue
 
-            # Light theme
-            html2, count = re.subn(r'<style>.*?</style>', LIGHT_STYLE, html, count=1, flags=re.S)
-            if count == 0:
-              if 'blog-article.css' not in html:
-                html2 = html.replace('</head>', LIGHT_STYLE + '\n</head>', 1)
-              else:
-                html2 = html
-            if count:
-              n_light += 1
-
-            # Language from path
-            if rel.startswith('Blog/pl/'):
+            if rel.startswith('Blog/pl/') or rel == 'Blog/pl/index.html':
               lang = 'pl'
-            elif rel.startswith('Blog/en/'):
+            elif rel.startswith('Blog/en/') or rel == 'Blog/en/index.html':
               lang = 'en'
             else:
               lang = 'it'
 
-            slug = '/' + rel.replace('/index.html', '/')
-            if not slug.endswith('/'):
-              slug += '/'
+            # Inject CSS/JS in head
+            if 'site-header.css' not in html:
+              html = html.replace('</head>', HEADER_CSS + '\n</head>', 1)
+            if 'site-header.js' not in html:
+              html = html.replace('</body>', HEADER_JS + '\n</body>', 1)
 
-            # Remove existing form block then inject
-            html2 = re.sub(r'<section class="blog-contact"[^>]*>.*?</section>\s*', '', html2, flags=re.S)
-            block = form_block(lang, slug)
+            # Light theme for articles (not listings)
+            if 'index.html' in rel and rel not in {'Blog/index.html','Blog/pl/index.html','Blog/it/index.html','Blog/en/index.html'}:
+              html2, count = re.subn(r'<style>.*?</style>', LIGHT_STYLE, html, count=1, flags=re.S)
+              if count:
+                html = html2
+              elif 'site-header.css' not in html:
+                html = html.replace('</head>', LIGHT_STYLE + '\n</head>', 1)
 
-            if '</main>' in html2:
-              html2 = html2.replace('</main>', block + '\n</main>', 1)
-            elif re.search(r'<footer', html2, re.I):
-              html2 = re.sub(r'(<footer)', block + r'\n\1', html2, count=1, flags=re.I)
+            # Replace existing header with consistent one
+            html = re.sub(r'<header[^>]*>.*?</header>\s*(?:<div class="mobile-menu"[^>]*>.*?</div>\s*)?', '', html, count=1, flags=re.S)
+            header = header_block(lang)
+            if '<body' in html:
+              html = re.sub(r'(<body[^>]*>)', r'\1\n' + header, html, count=1)
             else:
-              html2 = html2.replace('</body>', block + '\n</body>', 1)
+              html = header + html
 
-            if 'blog-footer' not in html2 and '</body>' in html2:
-              html2 = html2.replace('</body>', '<footer class="blog-footer">© Analytics 4</footer>\n</body>', 1)
+            # Contact form on articles
+            if rel not in {'Blog/index.html','Blog/pl/index.html','Blog/it/index.html','Blog/en/index.html'}:
+              slug = '/' + rel.replace('/index.html', '/')
+              if not slug.endswith('/'): slug += '/'
+              html = re.sub(r'<section class="blog-contact"[^>]*>.*?</section>\s*', '', html, flags=re.S)
+              block = form_block(lang, slug)
+              if '</main>' in html:
+                html = html.replace('</main>', block + '\n</main>', 1)
+              elif '</body>' in html:
+                html = html.replace('</body>', block + '\n</body>', 1)
 
-            path.write_text(html2, encoding='utf-8')
-            n_form += 1
-            print(f'form [{lang}]:', rel)
+            path.write_text(html, encoding='utf-8')
+            n += 1
+            print(f'header [{lang}]:', rel)
 
-          print(f'Done: light={n_light} forms={n_form}')
+          print(f'Done: {n} files updated')
           PY
 
       - uses: actions/configure-pages@v5
