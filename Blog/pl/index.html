@@ -10,26 +10,34 @@
 <link rel="alternate" hreflang="it" href="https://analytics4.online/Blog/"/>
 <link rel="alternate" hreflang="en" href="https://analytics4.online/Blog/en/"/>
 <link rel="alternate" hreflang="pl" href="https://analytics4.online/Blog/pl/"/>
+<link rel="stylesheet" href="/assets/site-header.css"/>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#0b0b0d;color:#eee;font-family:Arial,sans-serif;line-height:1.6}
-header{padding:20px 5%;border-bottom:1px solid #333}
-a{color:#ff963c;text-decoration:none}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#0a0a0a;font-family:Inter,system-ui,sans-serif;line-height:1.6}
 main{max-width:1100px;margin:40px auto;padding:0 22px}
 h1{font-size:1.8rem;margin-bottom:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-top:28px}
-.card{background:#16161a;border:1px solid #333;border-radius:12px;overflow:hidden;transition:border-color .2s}
-.card:hover{border-color:#ff963c}
+.card{background:#fff;border:1px solid #e5e5e5;border-radius:12px;overflow:hidden;transition:border-color .2s}
+.card:hover{border-color:#ff6a00}
 .card-body{padding:18px}
 .date{font-size:.8rem;color:#888;margin-bottom:6px}
-.card h2{font-size:1.05rem;margin:0 0 8px;color:#fff}
-.card p{font-size:.9rem;color:#bbb;margin:0}
+.card h2{font-size:1.05rem;margin:0 0 8px;color:#0a0a0a}
+.card p{font-size:.9rem;color:#525252;margin:0}
 .lang{display:flex;gap:16px;margin:16px 0;flex-wrap:wrap}
 </style>
 </head>
 <body>
-<header>
-<a href="../../">Analytics4</a> · <a href="../">Blog</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo"><img src="/assets/logo-analytics4.png" alt="Analytics 4" width="40" height="38"/><span>Analytics 4</span></a>
+    <nav class="nav-desktop"><a href="/">Strona główna</a><a href="/#servizi">Usługi</a><a href="/#perche">Dlaczego my</a><a href="/Blog/pl/">Case studies</a><a href="/#contatti">Kontakt</a></nav>
+    <div class="header-right">
+      <div class="lang-switch"><a href="/" class="active">PL</a><a href="/it/">IT</a><a href="/en/">EN</a></div>
+      <a href="/#contatti" class="btn btn-primary btn-header">Zapytaj o konsultację</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
 </header>
+<div class="mobile-menu" id="mobileMenu"><a href="/google-ads/">Google Ads</a><a href="/google-analytics-4/">Google Analytics 4</a><a href="/google-merchant-center/">Merchant Center</a><a href="/google-business-profile/">Business Profile</a><a href="/ai-strategia-cyfrowa/">AI w strategii</a><a href="/integracje-stron-ai/">Integracje AI</a><a href="/Blog/pl/">Case studies</a><a href="/o-nas/">O nas</a><a href="/#contatti">Kontakt</a></div>
 <main>
 <nav class="lang">
 <a href="../it/">Italiano</a>
@@ -39,20 +47,11 @@ h1{font-size:1.8rem;margin-bottom:8px}
 <h1>Blog – case studies i poradniki</h1>
 <p>Google Ads, SEO lokalne, e-commerce i generowanie leadów.</p>
 <div class="grid">
-<a class="card" href="/Blog/pl/analiza-konta-google-ads/"><div class="card-body"><div class="date">2026-12-09</div><h2>Analiza konta Google Ads</h2><p>Co sprawdzamy w audycie: struktura, bidding, tracking, feed.</p></div></a>
-<a class="card" href="/Blog/pl/wdrozenie-ga4-pomiar-konwersji-ecommerce/"><div class="card-body"><div class="date">2026-12-09</div><h2>Wdrożenie GA4 w e-commerce</h2><p>Pomiar konwersji, Enhanced Conversions i Consent Mode.</p></div></a>
-<a class="card" href="/Blog/pl/google-maps-case-study-wyniki/"><div class="card-body"><div class="date">2026-02-19</div><h2>Google Maps: +50% czatów</h2><p>Case study Business Profile — więcej rozmów i klientów lokalnych.</p></div></a>
-<a class="card" href="/Blog/pl/budget-google-ads-ecommerce-ile-potrzeba/"><div class="card-body"><div class="date">2026-01-01</div><h2>Budżet Google Ads e-commerce</h2><p>Ile naprawdę trzeba inwestować, by Google Ads działał.</p></div></a>
-<a class="card" href="/Blog/pl/consent-mode-v2/"><div class="card-body"><div class="date">2025-12-01</div><h2>Consent Mode v2</h2><p>Jak wdrożyć zgodność i nie stracić danych.</p></div></a>
-<a class="card" href="/Blog/pl/google-ads-grant/"><div class="card-body"><div class="date">2025-11-01</div><h2>Google Ads Grant</h2><p>Dotacje Google Ads dla organizacji non-profit.</p></div></a>
-<a class="card" href="/Blog/pl/checkout-e-commerce/"><div class="card-body"><div class="date">2025-10-01</div><h2>Checkout e-commerce</h2><p>Optymalizacja koszyka i konwersji.</p></div></a>
-<a class="card" href="/Blog/pl/ecommerce-dropshipping/"><div class="card-body"><div class="date">2025-09-01</div><h2>E-commerce dropshipping</h2><p>Skuteczne kampanie dla modelu dropshipping.</p></div></a>
-<a class="card" href="/Blog/pl/lead-generation-b2b-zdrowie-wellness-google-ads/"><div class="card-body"><div class="date">2025-08-01</div><h2>Lead Generation B2B: zdrowie i wellness</h2><p>Google Ads w branży health & wellness — case study.</p></div></a>
-<a class="card" href="/Blog/pl/lead-gen-vincente/"><div class="card-body"><div class="date">2023-01-15</div><h2>Lead gen: 206 tys. kliknięć</h2><p>19,2 tys. konwersji, budżet ×10 w 3 miesiące.</p></div></a>
-<a class="card" href="/Blog/pl/strona-internetowa-jako-handlowiec/"><div class="card-body"><div class="date">2025-06-01</div><h2>Strona jako handlowiec</h2><p>UX, szybkość i +85% zapisów online — case study.</p></div></a>
-<a class="card" href="/Blog/pl/ristrutturazione-google-ads-roas-feed-ai/"><div class="card-body"><div class="date">2025-07-01</div><h2>Restrukturyzacja Google Ads</h2><p>81 tys. sprzedaży i ROAS 6.66.</p></div></a>
-<a class="card" href="/Blog/pl/ai-w-google-ads-2026/"><div class="card-body"><div class="date">2026-01-15</div><h2>AI w Google Ads 2026</h2><p>Dlaczego same narzędzia nie wystarczą — strategia i partner.</p></div></a>
+<a class="card" href="/Blog/pl/analiza-konta-google-ads/"><div class="card-body"><div class="date">2026-12-09</div><h2>Analiza konta Google Ads</h2><p>Co sprawdzamy w audycie.</p></div></a>
+<a class="card" href="/Blog/pl/wdrozenie-ga4-pomiar-konwersji-ecommerce/"><div class="card-body"><div class="date">2026-12-09</div><h2>Wdrożenie GA4 w e-commerce</h2><p>Pomiar konwersji i Enhanced Conversions.</p></div></a>
+<a class="card" href="/Blog/pl/google-maps-case-study-wyniki/"><div class="card-body"><div class="date">2026-02-19</div><h2>Google Maps: +50% czatów</h2><p>Case study Business Profile.</p></div></a>
 </div>
 </main>
+<script src="/assets/site-header.js"></script>
 </body>
 </html>
