@@ -50,14 +50,14 @@ article h3{margin-top:24px;margin-bottom:8px;font-size:1.1rem}
 
           def header_block(lang):
             if lang == 'pl':
-              home, blog, cta_href, cta = '/', '/Blog/pl/', '/#contatti', 'Zapytaj o konsultację'
-              nav = [('Strona główna','/'),('Usługi','/#servizi'),('Dlaczego my','/#perche'),('Case studies',blog),('Kontakt','/#contatti')]
-              mobile = [('Google Ads','/google-ads/'),('Google Analytics 4','/google-analytics-4/'),('Merchant Center','/google-merchant-center/'),('Business Profile','/google-business-profile/'),('AI w strategii','/ai-strategia-cyfrowa/'),('Integracje AI','/integracje-stron-ai/'),('Case studies',blog),('O nas','/o-nas/'),('Kontakt','/#contatti')]
+              home, blog, cta_href, cta = '/', '/Blog/pl/', '/#kontakt', 'Zapytaj o konsultację'
+              nav = [('Strona główna','/'),('Usługi','/#uslugi'),('Dlaczego my','/#dlaczego'),('Case studies',blog),('Kontakt','/#kontakt')]
+              mobile = [('Google Ads','/google-ads/'),('Google Analytics 4','/google-analytics-4/'),('Merchant Center','/google-merchant-center/'),('Business Profile','/google-business-profile/'),('AI w strategii','/ai-strategia-cyfrowa/'),('Integracje AI','/integracje-stron-ai/'),('Case studies',blog),('O nas','/o-nas/'),('Kontakt','/#kontakt')]
               active = 'pl'
             elif lang == 'en':
-              home, blog, cta_href, cta = '/en/', '/Blog/en/', '/en/#contatti', 'Request consultation'
-              nav = [('Home',home),('Services','/en/#servizi'),('Why us','/en/#perche'),('Case studies',blog),('Contact','/en/#contatti')]
-              mobile = [('Google Ads','/en/google-ads/'),('Google Analytics 4','/en/google-analytics-4/'),('Merchant Center','/en/google-merchant-center/'),('Business Profile','/en/google-business-profile/'),('AI strategy','/en/ai-digital-strategy/'),('AI integrations','/en/website-integrations-ai/'),('Case studies',blog),('About us','/en/about/'),('Contact','/en/#contatti')]
+              home, blog, cta_href, cta = '/en/', '/Blog/en/', '/en/#contact', 'Request consultation'
+              nav = [('Home',home),('Services','/en/#services'),('Why us','/en/#why-us'),('Case studies',blog),('Contact','/en/#contact')]
+              mobile = [('Google Ads','/en/google-ads/'),('Google Analytics 4','/en/google-analytics-4/'),('Merchant Center','/en/google-merchant-center/'),('Business Profile','/en/google-business-profile/'),('AI strategy','/en/ai-digital-strategy/'),('AI integrations','/en/website-integrations-ai/'),('Case studies',blog),('About us','/en/about/'),('Contact','/en/#contact')]
               active = 'en'
             else:
               home, blog, cta_href, cta = '/it/', '/Blog/it/', '/it/#contatti', 'Richiedi consulenza'
