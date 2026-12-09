@@ -18,98 +18,37 @@
 <meta property="og:image" content="https://analytics4.online/assets/logo-analytics4.png"/>
 <link rel="icon" href="/assets/logo-analytics4.png" type="image/png"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Service","name":"Analiza konta i zarządzanie Google Ads","description":"Audyt konta Google Ads, optymalizacja kampanii Search, Shopping i Performance Max pod ROAS i CPA.","provider":{"@type":"Organization","name":"Analytics 4","url":"https://analytics4.online"},"areaServed":["PL","IT","EU"],"url":"https://analytics4.online/google-ads/","serviceType":"Google Ads management"}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Co obejmuje analiza konta Google Ads?","acceptedAnswer":{"@type":"Answer","text":"Strukturę kampanii, jakość słów kluczowych, bidding, nakładanie się, tracking konwersji i feed Merchant Center. Wynikiem jest plan działań i KPI na 90 dni."}},
-{"@type":"Question","name":"Ile kosztuje zarządzanie Google Ads?","acceptedAnswer":{"@type":"Answer","text":"Model ustalamy indywidualnie: fee stałe, % od budżetu mediowego lub wynagrodzenie od wyników. Po audycie proponujemy zakres i KPI."}},
-{"@type":"Question","name":"Czy pracujecie z Performance Max i Shopping?","acceptedAnswer":{"@type":"Answer","text":"Tak. Kontrolujemy feed Merchant Center, sygnały konwersji i strukturę, żeby automatyzacja nie działała w ciemno."}},
-{"@type":"Question","name":"Jak szybko widać efekty?","acceptedAnswer":{"@type":"Answer","text":"Pierwsze 2–4 tygodnie to audyt i przebudowa. Stabilne ROAS/CPA zwykle po 30–60 dniach, zależnie od budżetu i branży."}},
-{"@type":"Question","name":"Czy potrzebuję własnego budżetu reklamowego?","acceptedAnswer":{"@type":"Answer","text":"Tak – budżet mediowy jest po stronie klienta. My zarządzamy kontem, strategią i optymalizacją."}}
-]}
-</script>
-<style>
-:root{--orange:#FF6A00;--black:#0A0A0A;--gray-100:#F5F5F5;--gray-200:#E5E5E5;--gray-500:#737373}
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,sans-serif;color:var(--black);line-height:1.55}
-a{color:inherit;text-decoration:none}header{border-bottom:1px solid var(--gray-200);height:72px;display:flex;align-items:center;position:sticky;top:0;background:#fff;z-index:10}
-.inner{max-width:960px;margin:0 auto;padding:0 24px;width:100%}.hi{display:flex;justify-content:space-between;align-items:center}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700}.logo img{height:36px;width:auto}
-.lang a{margin-left:8px;font-size:.8rem;font-weight:600;color:var(--gray-500)}.lang a.active{color:var(--orange)}
-.btn{display:inline-flex;padding:12px 22px;background:var(--orange);color:#fff;border-radius:8px;font-weight:600}
-main{padding:48px 24px 80px}h1{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;margin:16px 0}
-h2{font-size:1.35rem;margin:32px 0 12px}.lead{font-size:1.15rem;color:var(--gray-500);max-width:700px;margin-bottom:20px}.intro{max-width:700px;margin-bottom:24px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 40px}.card{border:1px solid var(--gray-200);border-radius:12px;padding:20px}
-.card h3{margin-bottom:6px}.card p{color:var(--gray-500);font-size:.9rem}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0 40px}.step{background:var(--gray-100);border-radius:12px;padding:16px}
-.step .n{color:var(--orange);font-weight:800}.step h4{margin:6px 0}.step p{font-size:.85rem;color:var(--gray-500)}
-.summary{background:#FFF8F3;border:1px solid #FFE0CC;border-left:4px solid var(--orange);border-radius:12px;padding:18px 20px;margin:24px 0}
-.summary strong{color:var(--orange)}.summary ul{margin:10px 0 0;padding-left:20px}
-.faq{margin-top:40px;border-top:1px solid var(--gray-200);padding-top:24px}
-.faq details{border:1px solid var(--gray-200);border-radius:10px;padding:14px 16px;margin:12px 0;background:var(--gray-100)}
-.faq summary{cursor:pointer;font-weight:700}.faq details p{margin:12px 0 0;color:var(--gray-500)}
-footer{background:#111;color:#a3a3a3;padding:32px 24px;font-size:.875rem}.fi{max-width:960px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
-.fl{display:flex;align-items:center;gap:8px;color:#fff;font-weight:700}.fl img{height:24px}
-@media(max-width:800px){.grid,.steps{grid-template-columns:1fr}}
-</style>
+<link rel="stylesheet" href="/assets/site-header.css"/>
 </head>
 <body>
-<header><div class="inner hi">
-<a class="logo" href="/"><img src="/assets/logo-analytics4.png" alt="Analytics 4" width="40" height="38"/><span>Analytics 4</span></a>
-<div class="lang"><a href="/google-ads/" class="active">PL</a> <a href="/it/google-ads/">IT</a> <a href="/en/google-ads/">EN</a></div>
-</div></header>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo"><img src="/assets/logo-analytics4.png" alt="Analytics 4" width="40" height="38"/><span>Analytics 4</span></a>
+    <nav class="nav-desktop"><a href="/">Strona główna</a><a href="/#servizi">Usługi</a><a href="/#perche">Dlaczego my</a><a href="/Blog/pl/">Case studies</a><a href="/#contatti">Kontakt</a></nav>
+    <div class="header-right">
+      <div class="lang-switch"><a href="/" class="active">PL</a><a href="/it/">IT</a><a href="/en/">EN</a></div>
+      <a href="/#contatti" class="btn btn-primary btn-header">Zapytaj o konsultację</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu"><a href="/google-ads/">Google Ads</a><a href="/google-analytics-4/">Google Analytics 4</a><a href="/google-merchant-center/">Merchant Center</a><a href="/google-business-profile/">Business Profile</a><a href="/ai-strategia-cyfrowa/">AI w strategii</a><a href="/integracje-stron-ai/">Integracje AI</a><a href="/Blog/pl/">Case studies</a><a href="/o-nas/">O nas</a><a href="/#contatti">Kontakt</a></div>
 <main><div class="inner">
 <a href="/" style="color:var(--orange);font-weight:600">← Strona główna</a>
 <h1>Analiza konta Google Ads i zarządzanie kampaniami</h1>
 <p class="lead">Audyt, struktura, Search, Shopping i Performance Max — z fokusem na ROAS i CPA.</p>
-
 <div class="summary">
 <strong>W skrócie (30 sekund)</strong>
 <ul>
-<li><strong>Co robimy:</strong> analiza konta Google Ads + prowadzenie end-to-end (struktura, tracking, feed, bidding).</li>
-<li><strong>Dla kogo:</strong> e-commerce, lead gen B2B/B2C, non-profit (Grant).</li>
-<li><strong>Cel:</strong> ROAS, CPA i LTV — nie tylko kliknięcia.</li>
-<li><strong>Proces:</strong> audyt → strategia 90 dni → go-live → ciągła optymalizacja.</li>
-<li><strong>Następny krok:</strong> bezpłatna konsultacja i diagnostyka konta.</li>
+<li><strong>Co robimy:</strong> analiza konta Google Ads + prowadzenie end-to-end.</li>
+<li><strong>Cel:</strong> ROAS, CPA i LTV.</li>
+<li><strong>Następny krok:</strong> bezpłatna konsultacja.</li>
 </ul>
 </div>
-
-<p class="intro">Prowadzimy konta Google Ads jak wewnątrz Google: czysta struktura, testy kreatywne, Performance Max z kontrolą feedu. Każda decyzja oparta o dane i cel biznesowy.</p>
-
-<h2>Analiza konta Google Ads</h2>
-<p class="intro">Kompleksowy audyt konta obejmuje strukturę kampanii, jakość słów kluczowych, strategie bidowania, nakładanie się, tracking konwersji i jakość feedu Merchant Center. Wynikiem jest konkretny plan działań i KPI na 90 dni — nie ogólny raport.</p>
-
-<h2>Co zyskujesz</h2>
-<div class="grid">
-<div class="card"><h3>Analiza i struktura konta</h3><p>Czysta hierarchia kampanii – skalowalna i auditowalna.</p></div>
-<div class="card"><h3>Performance Max + Shopping</h3><p>Automatyzacja z kontrolą feedu i konwersji.</p></div>
-<div class="card"><h3>ROI i ROAS</h3><p>Optymalizacja pod CPA, marżę i LTV.</p></div>
-<div class="card"><h3>Raporty biznesowe</h3><p>Dashboardy: przychody, CAC, mix kanałów.</p></div>
-</div>
-
-<h2>Jak pracujemy</h2>
-<div class="steps">
-<div class="step"><div class="n">01</div><h4>Audyt konta</h4><p>Analiza struktury i ścieżek konwersji.</p></div>
-<div class="step"><div class="n">02</div><h4>Strategia</h4><p>Plan mediowy i KPI na 90 dni.</p></div>
-<div class="step"><div class="n">03</div><h4>Uruchomienie</h4><p>Struktura, tracking, feed, kreatywy.</p></div>
-<div class="step"><div class="n">04</div><h4>Optymalizacja</h4><p>Testy, skalowanie, raporty.</p></div>
-</div>
-
-<p style="text-align:center;margin:32px 0"><a class="btn" href="mailto:magda@analytics4.online">Umów bezpłatną analizę konta Google Ads</a></p>
-
-<section class="faq" id="faq">
-<h2>Najczęściej zadawane pytania</h2>
-<details><summary>1. Co obejmuje analiza konta Google Ads?</summary><p>Strukturę kampanii, jakość słów kluczowych, bidding, nakładanie się, tracking konwersji i feed Merchant Center. Wynikiem jest plan działań i KPI na 90 dni.</p></details>
-<details><summary>2. Ile kosztuje zarządzanie Google Ads?</summary><p>Model ustalamy indywidualnie: fee stałe, % od budżetu mediowego lub wynagrodzenie od wyników. Po audycie proponujemy zakres i KPI.</p></details>
-<details><summary>3. Czy pracujecie z Performance Max i Shopping?</summary><p>Tak. Kontrolujemy feed Merchant Center, sygnały konwersji i strukturę, żeby automatyzacja nie działała w ciemno.</p></details>
-<details><summary>4. Jak szybko widać efekty?</summary><p>Pierwsze 2–4 tygodnie to audyt i przebudowa. Stabilne ROAS/CPA zwykle po 30–60 dniach, zależnie od budżetu i branży.</p></details>
-<details><summary>5. Czy potrzebuję własnego budżetu reklamowego?</summary><p>Tak – budżet mediowy jest po stronie klienta. My zarządzamy kontem, strategią i optymalizacją.</p></details>
-</section>
+<p class="intro">Prowadzimy konta Google Ads jak wewnątrz Google.</p>
+<p style="text-align:center;margin:32px 0"><a class="btn" href="mailto:magda@analytics4.online">Umów bezpłatną analizę</a></p>
 </div></main>
-<footer><div class="fi">
-<div class="fl"><img src="/assets/logo-analytics4.png" alt=""/> Analytics 4</div>
-<div><a href="mailto:magda@analytics4.online">magda@analytics4.online</a> · <a href="tel:+48730031161">+48 730 031 161</a></div>
-</div></footer>
+<footer><div class="fi"><div class="fl"><img src="/assets/logo-analytics4.png" alt=""/> Analytics 4</div><div><a href="mailto:magda@analytics4.online">magda@analytics4.online</a></div></div></footer>
+<script src="/assets/site-header.js"></script>
 </body>
 </html>
