@@ -70,6 +70,8 @@
   <url><loc>https://analytics4.online/Blog/en/offerta-promo-google-ads/</loc><changefreq>monthly</changefreq><priority>0.55</priority></url>
 
   <!-- Blog PL -->
+  <url><loc>https://analytics4.online/Blog/pl/analiza-konta-google-ads/</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://analytics4.online/Blog/pl/wdrozenie-ga4-pomiar-konwersji-ecommerce/</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://analytics4.online/Blog/pl/consent-mode-v2/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://analytics4.online/Blog/pl/google-ads-grant/</loc><changefreq>monthly</changefreq><priority>0.65</priority></url>
   <url><loc>https://analytics4.online/Blog/pl/ecommerce-dropshipping/</loc><changefreq>monthly</changefreq><priority>0.65</priority></url>
