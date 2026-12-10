@@ -24,7 +24,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Czym różni się dobry setup GA4 od domyślnego?","acceptedAnswer":{"@type":"Answer","text":"Domyślny GA4 zbiera podstawowy ruch. Dobry setup ma data layer, eventy e-commerce/lead, Consent Mode v2, enhanced conversions i walidację względem CRM — dane nadają się do biddingu i decyzji."}},
-{"@type":"Question","name":"Czy wdrażacie Consent Mode v2?","acceptedAnswer":{"@type":"Answer","text":"Tak. Consent Mode v2 to standard przy GDPR: modelowanie konwersji przy braku zgody, bez utraty jakości sygnału dla Ads."}},
+{"@type":"Question","name":"Czy wdrażacie Consent Mode v2?","acceptedAnswer":{"@type":"Answer","text":"Tak. Consent Mode v2 komunikuje tagom Google wybory zgody. W trybie Advanced i przy wystarczającym wolumenie Google może modelować część nieobserwowanych konwersji."}},
 {"@type":"Question","name":"Ile trwa wdrożenie trackingu?","acceptedAnswer":{"@type":"Answer","text":"Typowy projekt: 1–3 tygodnie w zależności od złożoności strony, CMS i integracji CRM. Po wdrożeniu walidujemy DebugView i porównanie z CRM."}},
 {"@type":"Question","name":"Czy pracujecie z GTM i BigQuery?","acceptedAnswer":{"@type":"Answer","text":"Tak. GTM to domyślna warstwa tagów; BigQuery używamy przy większych wolumenach i raportach custom (lejki, atrybucja, cohorty)."}},
 {"@type":"Question","name":"Co obejmuje audyt trackingu?","acceptedAnswer":{"@type":"Answer","text":"Mapę eventów, lukę między Ads a CRM, Consent Mode, enhanced conversions i jakość sygnału do biddingu. Wynik: lista priorytetów i plan naprawy."}}
@@ -88,7 +88,7 @@ footer{background:#111;color:#a3a3a3;padding:32px 24px;font-size:.875rem}.fi{max
 <p style="text-align:center;margin:32px 0"><a class="btn" href="mailto:magda@analytics4.online">Zrób audyt trackingu GA4</a></p>
 <section class="faq" id="faq"><h2>Najczęściej zadawane pytania</h2>
 <details><summary>1. Czym różni się dobry setup GA4 od domyślnego?</summary><p>Domyślny GA4 zbiera podstawowy ruch. Dobry setup ma data layer, eventy e-commerce/lead, Consent Mode v2, enhanced conversions i walidację względem CRM — dane nadają się do biddingu i decyzji.</p></details>
-<details><summary>2. Czy wdrażacie Consent Mode v2?</summary><p>Tak. Consent Mode v2 to standard przy GDPR: modelowanie konwersji przy braku zgody, bez utraty jakości sygnału dla Ads.</p></details>
+<details><summary>2. Czy wdrażacie Consent Mode v2?</summary><p>Tak. Consent Mode v2 komunikuje tagom Google wybory zgody. W trybie Advanced i przy wystarczającym wolumenie Google może modelować część nieobserwowanych konwersji.</p></details>
 <details><summary>3. Ile trwa wdrożenie trackingu?</summary><p>Typowy projekt: 1–3 tygodnie w zależności od złożoności strony, CMS i integracji CRM. Po wdrożeniu walidujemy DebugView i porównanie z CRM.</p></details>
 <details><summary>4. Czy pracujecie z GTM i BigQuery?</summary><p>Tak. GTM to domyślna warstwa tagów; BigQuery używamy przy większych wolumenach i raportach custom (lejki, atrybucja, cohorty).</p></details>
 <details><summary>5. Co obejmuje audyt trackingu?</summary><p>Mapę eventów, lukę między Ads a CRM, Consent Mode, enhanced conversions i jakość sygnału do biddingu. Wynik: lista priorytetów i plan naprawy.</p></details>
