@@ -4,54 +4,82 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>O nas – Ex-Googlers z Krakowa | Analytics 4</title>
-  <meta name="description" content="Analytics 4 – agencja Google Ads, GA4 i Merchant Center założona przez specjalistów z doświadczeniem w Google Kraków. +10 lat wewnątrz Google."/>
+  <meta name="description" content="Analytics 4 Sp. z o.o. – agencja Google Ads, GA4 i Merchant Center z Krakowa. Ex-Googlers, ponad 10 lat doświadczenia łącznie."/>
   <link rel="canonical" href="https://analytics4.online/o-nas/"/>
   <link rel="icon" href="/assets/logo-analytics4.png" type="image/png"/>
   <link rel="alternate" hreflang="pl" href="https://analytics4.online/o-nas/"/>
   <link rel="alternate" hreflang="it" href="https://analytics4.online/it/chi-siamo/"/>
   <link rel="alternate" hreflang="en" href="https://analytics4.online/en/about/"/>
+  <link rel="stylesheet" href="/assets/site-header.css"/>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"AboutPage","name":"O nas","url":"https://analytics4.online/o-nas/","mainEntity":{"@type":"Organization","name":"Analytics 4 Sp. z o.o.","address":{"@type":"PostalAddress","streetAddress":"ul. Kordiana 54","addressLocality":"Kraków","postalCode":"30-653","addressCountry":"PL"},"telephone":"+48730031161","email":"magda@analytics4.online","founder":[{"@type":"Person","name":"Magda"},{"@type":"Person","name":"Stefano"}]}}
+  </script>
   <style>
-    :root{--orange:#FF6A00;--black:#0A0A0A;--gray-500:#737373;--gray-100:#F5F5F5}
-    *{box-sizing:border-box;margin:0;padding:0}
-    body{font-family:system-ui,sans-serif;color:var(--black);line-height:1.6}
-    a{color:var(--orange);text-decoration:none}
-    header{padding:20px 24px;border-bottom:1px solid #eee;display:flex;align-items:center;gap:12px}
-    header img{height:32px}
-    main{max-width:800px;margin:0 auto;padding:48px 24px}
-    h1{font-size:2rem;margin-bottom:16px}
-    h2{font-size:1.35rem;margin:32px 0 12px}
-    p{margin-bottom:16px;color:#333}
-    .badge{display:inline-block;background:rgba(255,106,0,.12);color:var(--orange);font-size:.85rem;font-weight:600;padding:6px 14px;border-radius:100px;margin-bottom:20px}
-    .cta{display:inline-block;margin-top:24px;background:var(--orange);color:#fff;padding:14px 28px;border-radius:8px;font-weight:600}
+    body{font-family:Inter,system-ui,sans-serif;margin:0;background:#fff;color:#0a0a0a;line-height:1.6}
+    main{max-width:800px;margin:40px auto;padding:0 24px 48px}a{color:#ff6a00}
+    h1{font-size:2rem;margin-bottom:16px}h2{font-size:1.35rem;margin:32px 0 12px}
+    .badge{display:inline-block;background:rgba(255,106,0,.12);color:#ff6a00;font-size:.85rem;font-weight:600;padding:6px 14px;border-radius:100px;margin-bottom:20px}
+    .team{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}
+    .person{border:1px solid #e5e5e5;border-radius:12px;padding:20px}
+    .person h3{margin:0 0 4px}.person .role{color:#ff6a00;font-size:.9rem;margin-bottom:8px}
+    .company{background:#f5f5f5;border-radius:10px;padding:16px 20px;margin:24px 0;font-size:.95rem}
     .contact-form{margin-top:24px;display:grid;gap:12px;max-width:420px}
     .contact-form input,.contact-form textarea{width:100%;padding:12px 14px;border:1px solid #ddd;border-radius:8px;font:inherit}
     .contact-form textarea{min-height:120px;resize:vertical}
-    .contact-form button{background:var(--orange);color:#fff;border:none;padding:14px 28px;border-radius:8px;font-weight:600;cursor:pointer;font-size:1rem}
-    .contact-form button:hover{opacity:.9}
-    footer{text-align:center;padding:40px 24px;color:var(--gray-500);font-size:.9rem;border-top:1px solid #eee;margin-top:48px}
+    .contact-form button{background:#ff6a00;color:#fff;border:none;padding:14px 28px;border-radius:8px;font-weight:600;cursor:pointer}
+    @media(max-width:600px){.team{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
-  <header>
-    <a href="/"><img src="/assets/logo-analytics4.png" alt="Analytics 4" width="36" height="34"/></a>
-    <a href="/" style="font-weight:700;color:#111">Analytics 4</a>
-  </header>
-  <main>
-    <div class="badge">Ex-Googlers · Kraków · +10 lat doświadczenia</div>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo"><img src="/assets/logo-analytics4.png" alt="Analytics 4" width="40" height="38"/><span>Analytics 4</span></a>
+    <nav class="nav-desktop"><a href="/">Strona główna</a><a href="/#uslugi">Usługi</a><a href="/#dlaczego">Dlaczego my</a><a href="/Blog/pl/">Case studies</a><a href="/#kontakt">Kontakt</a></nav>
+    <div class="header-right">
+      <div class="lang-switch"><a href="/" class="active">PL</a><a href="/it/">IT</a><a href="/en/">EN</a></div>
+      <a href="/#kontakt" class="btn btn-primary btn-header">Zapytaj o konsultację</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu"><a href="/google-ads/">Google Ads</a><a href="/google-analytics-4/">Google Analytics 4</a><a href="/google-merchant-center/">Merchant Center</a><a href="/Blog/pl/">Case studies</a><a href="/o-nas/">O nas</a><a href="/#kontakt">Kontakt</a></div>
+
+<main>
+    <div class="badge">Ex-Googlers · Kraków · ponad 10 lat doświadczenia łącznie</div>
     <h1>O nas</h1>
-    <p>Analytics 4 powstało z bezpośredniego doświadczenia wewnątrz Google. Nasi specjaliści pracowali w biurach Google w Krakowie – hubie R&amp;D – przez ponad dekadę, poznając od środka algorytmy, systemy reklamowe i narzędzia analityczne.</p>
-    <p>Trzy lata temu założyliśmy agencję, aby przenieść tę wiedzę „insider” do firm, które chcą realnych wyników z Google Ads, GA4, Merchant Center i Google Business Profile.</p>
+    <p>Analytics 4 powstało z bezpośredniego doświadczenia wewnątrz Google. Nasi specjaliści pracowali w biurach Google w Krakowie – hubie R&D – poznając od środka algorytmy, systemy reklamowe i narzędzia analityczne.</p>
+    <p>Agencję założyliśmy, aby przenieść tę wiedzę „insider” do firm, które chcą realnych wyników z Google Ads, GA4, Merchant Center i Google Business Profile.</p>
+
+    <h2>Zespół</h2>
+    <div class="team">
+      <div class="person">
+        <h3>Magda</h3>
+        <div class="role">Account Manager · Polska</div>
+        <p>Kontakt dla klientów PL. Specjalizacja: Google Ads, Merchant Center, Business Profile.</p>
+        <p><a href="mailto:magda@analytics4.online">magda@analytics4.online</a> · +48 730 031 161</p>
+      </div>
+      <div class="person">
+        <h3>Stefano</h3>
+        <div class="role">Account Manager · Italia / International</div>
+        <p>Kontakt per clienti IT ed EN. Specializzazione: Google Ads, GA4, tracking.</p>
+        <p><a href="mailto:stefano@analytics4.online">stefano@analytics4.online</a> · +39 347 198 8894</p>
+      </div>
+    </div>
 
     <h2>Dlaczego to ma znaczenie</h2>
     <p>Nie uczymy się narzędzi z dokumentacji. Używaliśmy ich codziennie od wewnątrz: wiemy, jak Google ocenia jakość, jak działa Smart Bidding, jak Consent Mode wpływa na modelowanie i dlaczego feed Merchant Center bywa decydujący dla ROAS.</p>
 
     <h2>Jak pracujemy</h2>
-    <p>Jeden dedykowany Account Manager, pełna transparentność danych, fokus na ROI/ROAS i ciągła optymalizacja. Nie sprzedajemy „kampanii” – budujemy system pomiaru i wzrostu oparty na danych.</p>
+    <p>Dedykowany Account Manager, pełna transparentność danych, fokus na ROI/ROAS i ciągła optymalizacja. Nie sprzedajemy „kampanii” – budujemy system pomiaru i wzrostu oparty na danych.</p>
+
+    <div class="company">
+      <strong>Analytics 4 Sp. z o.o.</strong><br/>
+      ul. Kordiana 54, 30-653 Kraków, Polska<br/>
+      NIP 5252601575<br/>
+      <a href="mailto:magda@analytics4.online">magda@analytics4.online</a> · +48 730 031 161
+    </div>
 
     <h2>Kontakt</h2>
-    <p><strong>+48 730 031 161</strong><br/>
-    <a href="mailto:magda@analytics4.online">magda@analytics4.online</a></p>
-
     <form class="contact-form" action="https://formsubmit.co/magda@analytics4.online" method="POST">
       <input type="hidden" name="_subject" value="Kontakt ze strony Analytics 4 (PL)">
       <input type="hidden" name="_captcha" value="false">
@@ -62,9 +90,11 @@
       <textarea name="message" placeholder="Wiadomość" required></textarea>
       <button type="submit">Wyślij wiadomość</button>
     </form>
-  </main>
-  <footer>
-    <a href="/">Strona główna</a> · <a href="/privacy/">Prywatność</a> · <a href="/cookie/">Cookies</a>
-  </footer>
+</main>
+<footer style="background:#111;color:#a3a3a3;padding:28px 5%;text-align:center;font-size:.9rem">
+Analytics 4 Sp. z o.o. · ul. Kordiana 54, 30-653 Kraków · NIP 5252601575<br/>
+<a href="mailto:magda@analytics4.online" style="color:#ff6a00">magda@analytics4.online</a> · <a href="/privacy/" style="color:#a3a3a3">Prywatność</a>
+</footer>
+<script src="/assets/site-header.js"></script>
 </body>
 </html>
