@@ -1,10 +1,15 @@
 ---
 title: 'Strategic Google Ads Restructure: 81K+ Sales & ROAS Growth. The E-commerce
   Secret in the AI Era'
-description: ''
+description: 'Case study restrukturyzacji Google Ads: feed Merchant Center, assety
+  AI-friendly i Target ROAS. 81,1 tys. sprzedaży, ROAS 6.66, CPA stabilny ~17,50 €.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/50e39a6af2e1d4585b2e.png
 published: true
+translation_key: ristrutturazione-google-ads-roas-feed-ai
+slug: restrukturyzacja-google-ads-roas-feed-ai
+preserve_html: true
+seo_title: 'Restrukturyzacja Google Ads: 81 tys. sprzedaży i ROAS 6.66'
 ---
 
 Welcome to the age of data-driven digital marketing, powered by **Artificial Intelligence (AI)**. Performance in **Google Ads** campaigns is no longer guesswork, but the result of meticulous optimization across three core pillars: the **Product Feed**, content quality, and the **Bidding Strategy**.

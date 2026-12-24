@@ -1,10 +1,13 @@
 ---
 title: '🌿 Rivoluzione Verde nel B2B: Strategie di Lead Generation per Aziende di Certificazione
   Ambientale e Finanziamenti'
-description: ''
+description: 'Case study: da download PDF a lead B2B qualificati. SEO e Google Ads
+  dopo migrazione sito e ristrutturazione account.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/da03405578d6c279617c.png
 published: true
+translation_key: strategia-lead-generation-certificazione-ambientale
+seo_title: Lead generation B2B per certificazione ambientale
 ---
 
 Come l'ottimizzazione mirata e la sinergia tra SEO e Google Ads hanno trasformato i download in contatti qualificati, superando ritardi tecnici e migrazioni.

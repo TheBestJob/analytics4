@@ -164,6 +164,82 @@ def bootstrap():
     print(f'Imported {total} existing article versions. Existing CMS files preserved.')
 
 
+# Polish public URLs often use translated slugs. Keep CMS filenames stable.
+PL_PUBLIC_SLUGS = {
+    'budget-google-ads-ecommerce-quanto-serve': 'budget-google-ads-ecommerce-ile-potrzeba',
+    'checkout-e-commerce': 'kasa-e-commerce',
+    'gestione-google-maps-case-study-risultati': 'google-maps-case-study-wyniki',
+    'lead-gen-vincente': 'lead-gen-zwycieski',
+    'lead-generation-b2b-salute-benessere-google-ads': 'lead-generation-b2b-zdrowie-wellness-google-ads',
+    'offerta-promo-google-ads': 'oferta-promo-google-ads',
+    'ristrutturazione-google-ads-roas-feed-ai': 'restrukturyzacja-google-ads-roas-feed-ai',
+}
+
+
+def article_rel(lang, slug):
+    return f'Blog/{slug}/index.html' if lang == 'it' else f'Blog/{lang}/{slug}/index.html'
+
+
+def fallback_description(text, limit=160):
+    clean = re.sub(r'\s+', ' ', str(text or '')).strip()
+    if len(clean) <= limit:
+        return clean
+    cut = clean[:limit].rsplit(' ', 1)[0].rstrip('.,;:')
+    return (cut or clean[:limit]) + '…'
+
+
+def existing_html_meta(rel):
+    path = ROOT / rel
+    if not path.exists():
+        return {}
+    soup = BeautifulSoup(path.read_text(encoding='utf-8', errors='replace'), 'html.parser')
+    desc = soup.find('meta', attrs={'name': 'description'})
+    title = soup.title.get_text(' ', strip=True) if soup.title else ''
+    if title.endswith(' | Analytics4'):
+        title = title[: -len(' | Analytics4')]
+    elif title.endswith(' | Analytics 4'):
+        title = title[: -len(' | Analytics 4')]
+    published = soup.find('meta', attrs={'property': 'article:published_time'})
+    return {
+        'description': desc.get('content', '').strip() if desc else '',
+        'seo_title': title,
+        'date': published.get('content', '') if published else '',
+        'html': path.read_text(encoding='utf-8', errors='replace'),
+    }
+
+
+def is_redirect_html(text):
+    low = (text or '').lower()
+    if 'http-equiv="refresh"' in low or "http-equiv='refresh'" in low:
+        return True
+    return '<title>redirect' in low or '<title>przekierowanie' in low
+
+
+def looks_hand_tuned(text):
+    low = text or ''
+    return (
+        'class="faq"' in low
+        or "class='faq'" in low
+        or 'class="summary"' in low
+        or "class='summary'" in low
+        or 'FAQPage' in low
+        or 'site-header.css' in low
+    )
+
+
+def sitemap_protected_paths():
+    sitemap = ROOT / 'sitemap.xml'
+    protected = set()
+    if not sitemap.exists():
+        return protected
+    for loc in re.findall(r'<loc>(https://analytics4\.online/[^<]+)</loc>', sitemap.read_text(encoding='utf-8')):
+        path = loc.replace('https://analytics4.online', '').strip('/')
+        if not path:
+            continue
+        protected.add(path + '/index.html')
+    return protected
+
+
 def parse_post(path, lang):
     raw = path.read_text(encoding='utf-8')
     parts = raw.split('---', 2) if raw.startswith('---') else []
@@ -172,27 +248,161 @@ def parse_post(path, lang):
     meta = yaml.safe_load(parts[1]) or {}
     if not isinstance(meta, dict):
         raise ValueError(f'Invalid frontmatter: {path}')
-    slug = path.stem
-    if not safe_slug(slug):
+    file_slug = path.stem
+    if not safe_slug(file_slug):
         raise ValueError(f'Invalid article filename: {path.name}')
+    slug = str(meta.get('slug') or '').strip() or file_slug
+    if lang == 'pl' and slug == file_slug:
+        slug = PL_PUBLIC_SLUGS.get(file_slug, file_slug)
+    if not safe_slug(slug):
+        raise ValueError(f'Invalid public slug for {path.name}: {slug}')
+    translation_key = str(meta.get('translation_key') or file_slug).strip() or file_slug
     body = markdown.markdown(parts[2].strip(), extensions=['extra', 'sane_lists'])
     soup = BeautifulSoup(body, 'html.parser')
     for img in soup.select('img[src]'):
         img['src'] = normalise_asset(img['src'])
+    html_body = str(soup)
+    description = str(meta.get('description') or '').strip()
+    if not description:
+        description = fallback_description(soup.get_text(' ', strip=True))
+    rel = article_rel(lang, slug)
+    existing = existing_html_meta(rel)
+    if not str(meta.get('description') or '').strip() and existing.get('description'):
+        description = existing['description']
+    preserve = meta.get('preserve_html', meta.get('hand_tuned', False)) is True
+    if existing.get('html') and looks_hand_tuned(existing['html']):
+        preserve = True
     return {
         'slug': slug,
+        'file_slug': file_slug,
+        'translation_key': translation_key,
         'title': str(meta.get('title') or slug.replace('-', ' ')),
-        'description': str(meta.get('description') or ''),
-        'date': clean_date(meta.get('date')),
+        'seo_title': str(meta.get('seo_title') or existing.get('seo_title') or meta.get('title') or slug.replace('-', ' ')),
+        'description': description,
+        'date': clean_date(meta.get('date') or existing.get('date')),
         'image': normalise_asset(meta.get('image')),
-        'html': str(soup),
+        'html': html_body,
         'language': lang,
         'published': meta.get('published', True) is not False,
+        'preserve_html': preserve,
+        'source': str(path.relative_to(ROOT)),
     }
 
 
 def write_json(path, data):
     legacy.write(path, json.dumps(data, ensure_ascii=False, indent=2))
+
+
+def ensure_page_seo(rel, post, lang, translated):
+    path = ROOT / rel
+    html = path.read_text(encoding='utf-8', errors='replace')
+    soup = BeautifulSoup(html, 'html.parser')
+    canonical = legacy.absolute_url(legacy.public_article_path(lang, post['slug']))
+    urls = legacy.translation_urls(translated)
+    urls.setdefault(lang, canonical)
+    if soup.html and not soup.html.get('lang'):
+        soup.html['lang'] = lang
+    head = soup.head
+    if head is None:
+        return html
+
+    def upsert_meta(attrs, content):
+        tag = soup.find('meta', attrs=attrs)
+        if tag is None:
+            tag = soup.new_tag('meta')
+            for key, value in attrs.items():
+                tag[key] = value
+            head.append(tag)
+        tag['content'] = content
+
+    def upsert_link(rel_value, href, hreflang=None):
+        found = None
+        for tag in soup.find_all('link'):
+            rels = tag.get('rel') or []
+            if isinstance(rels, str):
+                rels = [rels]
+            if rel_value in rels and (hreflang is None or tag.get('hreflang') == hreflang):
+                found = tag
+                break
+        if found is None:
+            found = soup.new_tag('link')
+            found['rel'] = rel_value
+            if hreflang:
+                found['hreflang'] = hreflang
+            head.append(found)
+        found['href'] = href
+
+    existing_desc = soup.find('meta', attrs={'name': 'description'})
+    if post.get('description') and not (existing_desc and (existing_desc.get('content') or '').strip()):
+        upsert_meta({'name': 'description'}, post['description'])
+    upsert_link('canonical', canonical)
+    for code in ('pl', 'it', 'en'):
+        href = urls.get(code)
+        existing = soup.find('link', attrs={'rel': 'alternate', 'hreflang': code})
+        if href:
+            upsert_link('alternate', href, code)
+        elif existing:
+            existing.decompose()
+    default = urls.get('pl') or canonical
+    upsert_link('alternate', default, 'x-default')
+    # Never leave a /pl/ hreflang or canonical target.
+    for tag in soup.find_all('link'):
+        href = tag.get('href') or ''
+        if 'analytics4.online/pl/' in href or href.rstrip('/').endswith('/pl'):
+            tag['href'] = href.replace('https://analytics4.online/pl/', 'https://analytics4.online/')
+    if not soup.find('script', attrs={'type': 'application/ld+json'}):
+        script = soup.new_tag('script')
+        script['type'] = 'application/ld+json'
+        script.string = legacy.article_json_ld(post, lang, canonical)
+        head.append(script)
+    else:
+        for script in soup.find_all('script', attrs={'type': 'application/ld+json'}):
+            raw = script.string or script.get_text() or ''
+            if 'http://analytics4.online' in raw:
+                script.string = raw.replace('http://analytics4.online', 'https://analytics4.online')
+    return str(soup)
+
+
+def seo_complete(html, lang, slug):
+    soup = BeautifulSoup(html or '', 'html.parser')
+    canonical = legacy.absolute_url(legacy.public_article_path(lang, slug))
+    canon = soup.find('link', rel='canonical')
+    desc = soup.find('meta', attrs={'name': 'description'})
+    langs = {tag.get('hreflang') for tag in soup.find_all('link', rel='alternate') if tag.get('hreflang')}
+    return (
+        bool(canon and canon.get('href') == canonical)
+        and bool(desc and (desc.get('content') or '').strip())
+        and bool(soup.find('script', attrs={'type': 'application/ld+json'}))
+        and 'x-default' in langs
+        and lang in langs
+    )
+
+
+def write_article(post, lang, translated, outputs):
+    rel = article_rel(lang, post['slug'])
+    target = ROOT / rel
+    existing = target.read_text(encoding='utf-8', errors='replace') if target.exists() else ''
+    if existing and is_redirect_html(existing) and not post.get('preserve_html'):
+        # Keep legacy redirect stubs instead of replacing them with a thin CMS article.
+        outputs.add(rel)
+        return
+    if post.get('preserve_html') and existing and not is_redirect_html(existing):
+        if not seo_complete(existing, lang, post['slug']):
+            legacy.write(rel, ensure_page_seo(rel, post, lang, translated))
+    else:
+        legacy.write(rel, legacy.article_html(post, lang, translated))
+    outputs.add(rel)
+
+
+def write_archive(lang, posts, outputs):
+    rel = f'Blog/{lang}/index.html'
+    target = ROOT / rel
+    existing = target.read_text(encoding='utf-8', errors='replace') if target.exists() else ''
+    if existing and 'rel="canonical"' in existing and 'hreflang=' in existing:
+        outputs.add(rel)
+        return
+    legacy.write(rel, legacy.archive(posts, lang, 2))
+    outputs.add(rel)
 
 
 def build():
@@ -206,25 +416,20 @@ def build():
     versions = {}
     for lang, posts in feeds.items():
         for post in posts:
-            versions.setdefault(post['slug'], {})[lang] = post
+            versions.setdefault(post['translation_key'], {})[lang] = post
 
     outputs = set()
-    for slug, langs in versions.items():
+    for _key, langs in versions.items():
         for lang, post in langs.items():
-            rel = (f'Blog/{slug}/index.html' if lang == 'it'
-                   else f'Blog/{lang}/{slug}/index.html')
-            legacy.write(rel, legacy.article_html(post, lang, langs))
-            outputs.add(rel)
+            write_article(post, lang, langs, outputs)
     for lang, posts in feeds.items():
-        rel = f'Blog/{lang}/index.html'
-        legacy.write(rel, legacy.archive(posts, lang, 2))
-        outputs.add(rel)
+        write_archive(lang, posts, outputs)
 
     old = read_json(STATE, [])
     old = old if isinstance(old, list) else []
     root_archive = ROOT / 'Blog' / 'index.html'
     if not root_archive.exists() or 'Blog/index.html' in old:
-        legacy.write('Blog/index.html', legacy.archive(feeds['it'], 'it', 1))
+        legacy.write('Blog/index.html', legacy.archive(feeds['pl'] or feeds['it'], 'pl', 1))
         outputs.add('Blog/index.html')
 
     cards = {
@@ -240,22 +445,28 @@ def build():
     write_json('content/blog_cards.json', cards['it'])
     write_json('content/blog_cards_multilingual.json', cards)
     write_json('content/blog_languages.json', {
-        lang: [{k: v for k, v in p.items() if k != 'published'} for p in posts]
+        lang: [{k: v for k, v in p.items() if k not in ('published', 'preserve_html')} for p in posts]
         for lang, posts in feeds.items()})
     write_json('content/blog_manifest.json', {
-        'posts': [{k: v for k, v in p.items() if k != 'published'} for p in feeds['it']],
+        'posts': [{k: v for k, v in p.items() if k not in ('published', 'preserve_html')} for p in feeds['it']],
         'exported': len(feeds['it']),
         'discovered': sum(len(p) for p in feeds.values()),
         'failed_articles': 0,
     })
 
+    protected = sitemap_protected_paths()
     for rel in old:
         target = (ROOT / str(rel)).resolve()
-        if (rel not in outputs and target.is_relative_to((ROOT / 'Blog').resolve())
-                and target.is_file()):
-            target.unlink()
-            if target.parent != (ROOT / 'Blog').resolve() and not any(target.parent.iterdir()):
-                target.parent.rmdir()
+        if rel in outputs or rel in protected:
+            continue
+        if not (target.is_relative_to((ROOT / 'Blog').resolve()) and target.is_file()):
+            continue
+        existing = target.read_text(encoding='utf-8', errors='replace')
+        if is_redirect_html(existing) or looks_hand_tuned(existing):
+            continue
+        target.unlink()
+        if target.parent != (ROOT / 'Blog').resolve() and not any(target.parent.iterdir()):
+            target.parent.rmdir()
     write_json('content/cms_generated_paths.json', sorted(outputs))
 
     print('Published article counts:')

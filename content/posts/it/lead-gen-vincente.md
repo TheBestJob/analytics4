@@ -1,10 +1,14 @@
 ---
 title: 'Lead Generation: Quando l''Investimento Ripaga. Un Caso di Studio da 206K
   Clic e un ROI Eccezionale'
-description: ''
+description: 'Case study Lead Gen: 206.000 clic, 19.200 conversioni a €7,64, budget
+  da 2K a 20K €/mese in 3 mesi. Keyword, segmentazione e UX del sito.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/61c4bfd440f7e9ddb3c8.png
 published: true
+translation_key: lead-gen-vincente
+preserve_html: true
+seo_title: 'Lead Generation: 206K clic, 19.2K conversioni, budget ×10 in 3 mesi'
 ---
 
 ## 

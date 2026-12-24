@@ -1,9 +1,12 @@
 ---
 title: Maximize your success with Google Ads, Analytics and Merchant Center
-description: 'Google Ads, Analytics and Merchant Center management with a performance fee: pay 5% of Google Ads revenue, with no fixed monthly cost.'
+description: 'Google Ads, Analytics and Merchant Center management with a performance
+  fee: pay 5% of Google Ads revenue, with no fixed monthly cost.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/1e19fb2be54755d08343.jpg
 published: true
+translation_key: offerta-promo-google-ads
+seo_title: Maximize your success with Google Ads, Analytics and Merchant Center
 ---
 
 ## Need a web marketing agency to manage your Google ads?

@@ -1,9 +1,12 @@
 ---
 title: 'Banner Cookie e Consent Mode: La Guida Completa per il Tuo Sito Web'
-description: ''
+description: Come riconoscere un banner cookie a norma GDPR e come funziona Google
+  Consent Mode per Analytics e Ads.
 date: '2026-01-01'
 image: /analytics4/assets/blog/f5ee4719c93ccd51e5cc.webp
 published: true
+translation_key: consent-mode-spiegato-facile
+seo_title: 'Banner cookie e Consent Mode: guida completa'
 ---
 
 In un'epoca in cui la privacy online è al centro dell'attenzione, capire come funzionano i banner cookie è fondamentale per qualsiasi proprietario di sito web. Ma come si fa a distinguere un banner a norma di legge da uno obsoleto? E cos'è esattamente la Consent Mode di Google? Questa guida ti spiega tutto, in modo semplice e chiaro.

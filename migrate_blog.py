@@ -43,6 +43,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://analytics4.online"
+SITE = BASE
 
 LANGS = {
     "it": "Italiano",
@@ -532,7 +533,111 @@ def extract(soup, url, lang, download):
 # PAGE TEMPLATES
 # --------------------------------------------------
 
-def layout(title, body, lang, depth):
+def public_article_path(lang, slug):
+    if lang == "it":
+        return f"/Blog/{slug}/"
+    return f"/Blog/{lang}/{slug}/"
+
+
+def public_archive_path(lang):
+    return f"/Blog/{lang}/"
+
+
+def absolute_url(path):
+    if not path:
+        return SITE + "/"
+    if path.startswith("http://") or path.startswith("https://"):
+        return path.replace("http://analytics4.online", SITE)
+    if not path.startswith("/"):
+        path = "/" + path
+    return SITE + path
+
+
+def translation_urls(translated):
+    urls = {}
+    if not isinstance(translated, dict):
+        return urls
+    for code, item in translated.items():
+        if code not in LANGS:
+            continue
+        slug = item.get("slug") if isinstance(item, dict) else None
+        if slug:
+            urls[code] = absolute_url(public_article_path(code, slug))
+    return urls
+
+
+def hreflang_links(urls, current_url):
+    links = []
+    for code in ("pl", "it", "en"):
+        href = urls.get(code)
+        if href:
+            links.append(
+                f'<link rel="alternate" hreflang="{code}" href="{html.escape(href, quote=True)}"/>'
+            )
+    default = urls.get("pl") or current_url
+    links.append(
+        f'<link rel="alternate" hreflang="x-default" href="{html.escape(default, quote=True)}"/>'
+    )
+    return "\n".join(links)
+
+
+def article_json_ld(post, lang, canonical):
+    payload = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": post.get("title") or "",
+        "description": post.get("description") or "",
+        "inLanguage": lang,
+        "datePublished": post.get("date") or "",
+        "mainEntityOfPage": canonical,
+        "url": canonical,
+        "author": {"@type": "Organization", "name": "Analytics 4", "url": SITE + "/"},
+        "publisher": {
+            "@type": "Organization",
+            "name": "Analytics 4",
+            "url": SITE + "/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": SITE + "/assets/logo-analytics4.png",
+            },
+        },
+    }
+    image = post.get("image") or ""
+    if image:
+        payload["image"] = absolute_url(image if image.startswith("/") else "/" + image)
+    return json.dumps(payload, ensure_ascii=False)
+
+
+def archive_json_ld(title, description, lang, canonical):
+    payload = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": title,
+        "description": description,
+        "url": canonical,
+        "inLanguage": lang,
+        "isPartOf": {"@type": "WebSite", "name": "Analytics 4", "url": SITE + "/"},
+    }
+    return json.dumps(payload, ensure_ascii=False)
+
+
+def seo_head(title, description, canonical, lang, urls, json_ld, og_type="article"):
+    desc = html.escape(description or "", quote=True)
+    canon = html.escape(canonical, quote=True)
+    page_title = html.escape(title)
+    locale = {"pl": "pl_PL", "it": "it_IT", "en": "en_US"}.get(lang, lang)
+    return f"""<meta name="description" content="{desc}"/>
+<link rel="canonical" href="{canon}"/>
+<meta property="og:title" content="{page_title}"/>
+<meta property="og:description" content="{desc}"/>
+<meta property="og:type" content="{og_type}"/>
+<meta property="og:url" content="{canon}"/>
+<meta property="og:locale" content="{locale}"/>
+{hreflang_links(urls, canonical)}
+<script type="application/ld+json">{json_ld}</script>"""
+
+
+def layout(title, body, lang, depth, seo=None):
     root = "../" * depth
 
     links = " ".join(
@@ -554,6 +659,29 @@ def layout(title, body, lang, depth):
         for code, label in LANGS.items()
     )
 
+    seo = seo or {}
+    description = seo.get("description") or ""
+    canonical = seo.get("canonical") or absolute_url(
+        public_archive_path(lang) if lang != "it" else "/Blog/"
+    )
+    urls = seo.get("urls") or {
+        "pl": absolute_url("/Blog/pl/"),
+        "it": absolute_url("/Blog/it/"),
+        "en": absolute_url("/Blog/en/"),
+    }
+    json_ld = seo.get("json_ld") or archive_json_ld(
+        title, description, lang, canonical
+    )
+    seo_block = seo_head(
+        title,
+        description,
+        canonical,
+        lang,
+        urls,
+        json_ld,
+        seo.get("og_type") or "website",
+    )
+
     return f"""<!doctype html>
 <html lang="{html.escape(lang)}">
 <head>
@@ -562,6 +690,7 @@ def layout(title, body, lang, depth):
       content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
 <title>{html.escape(title)} | Analytics4</title>
+{seo_block}
 
 <style>
 * {{
@@ -695,22 +824,13 @@ def article_html(post, lang, translated):
 
     for code, label in LANGS.items():
         if code in translated:
-            if code == "it":
-                target = (
-                    root
-                    + "Blog/"
-                    + slug
-                    + "/"
-                )
-            else:
-                target = (
-                    root
-                    + "Blog/"
-                    + code
-                    + "/"
-                    + slug
-                    + "/"
-                )
+            other = translated[code]
+            other_slug = (
+                other.get("slug")
+                if isinstance(other, dict) and other.get("slug")
+                else slug
+            )
+            target = root + public_article_path(code, other_slug).lstrip("/")
         else:
             target = (
                 root
@@ -768,12 +888,48 @@ def article_html(post, lang, translated):
         + "</article>"
     )
 
+    canonical = absolute_url(public_article_path(lang, slug))
+    urls = translation_urls(translated if isinstance(translated, dict) else {})
+    if lang not in urls:
+        urls[lang] = canonical
+    description = post.get("description") or ""
+    seo = {
+        "description": description,
+        "canonical": canonical,
+        "urls": urls,
+        "json_ld": article_json_ld(post, lang, canonical),
+        "og_type": "article",
+    }
+    page_title = post.get("seo_title") or post["title"]
     return layout(
-        post["title"],
+        page_title,
         body,
         lang,
-        depth
+        depth,
+        seo,
     )
+
+
+ARCHIVE_COPY = {
+    "pl": {
+        "title": "Case studies Google Ads i poradniki",
+        "heading": "Blog – case studies i poradniki",
+        "description": "Polskie case studies: Google Ads, GA4, lokalne SEO i e-commerce. Realne wyniki klientów Analytics 4.",
+        "empty": "Brak artykułów w tym języku.",
+    },
+    "it": {
+        "title": "Casi studio Google Ads e guide pratiche",
+        "heading": "Casi studio e guide pratiche",
+        "description": "Casi studio in italiano su Google Ads, GA4, checkout, Merchant Center e SEO locale. Numeri reali dei clienti Analytics 4.",
+        "empty": "Nessun articolo disponibile in questa lingua.",
+    },
+    "en": {
+        "title": "Google Ads Case Studies and Growth Guides",
+        "heading": "Case studies & best practices",
+        "description": "English case studies on Google Ads, GA4, checkout conversion, Merchant Center and local SEO. Real client numbers from Analytics 4.",
+        "empty": "No articles available in this language yet.",
+    },
+}
 
 
 def archive(posts, lang, depth):
@@ -836,24 +992,40 @@ def archive(posts, lang, depth):
             + "</a>"
         )
 
+    copy = ARCHIVE_COPY.get(lang, ARCHIVE_COPY["en"])
     if cards:
         listing = "".join(cards)
     else:
-        listing = (
-            "<p>No articles available "
-            "in this language yet.</p>"
-        )
+        listing = "<p>" + html.escape(copy["empty"]) + "</p>"
 
     body = (
-        "<h1>Blog & Insights</h1>"
+        "<h1>"
+        + html.escape(copy["heading"])
+        + "</h1>"
         + listing
     )
 
+    canonical = absolute_url("/Blog/" if depth == 1 else public_archive_path(lang))
+    urls = {
+        "pl": absolute_url("/Blog/pl/"),
+        "it": absolute_url("/Blog/it/"),
+        "en": absolute_url("/Blog/en/"),
+    }
+    seo = {
+        "description": copy["description"],
+        "canonical": canonical,
+        "urls": urls,
+        "json_ld": archive_json_ld(
+            copy["title"], copy["description"], lang if depth != 1 else "pl", canonical
+        ),
+        "og_type": "website",
+    }
     return layout(
-        "Blog & Insights",
+        copy["title"] if depth != 1 else "Case studies i dobre praktyki Google Ads",
         body,
-        lang,
-        depth
+        lang if depth != 1 else "pl",
+        depth,
+        seo,
     )
 
 

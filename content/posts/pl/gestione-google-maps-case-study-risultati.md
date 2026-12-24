@@ -1,10 +1,16 @@
 ---
 title: 'Google Maps e Profilo dell’Attività: Come Trasformare le Ricerche Locali in
   Nuovi Clienti (Case Study)'
-description: ''
+description: 'Case study Google Business Profile (Profil Firmy): +98% wskazówek dojazdu,
+  +50% czatów WhatsApp, +41% wizyt na stronie. Jak zarządzać Google Maps, by lokalne
+  wyszukiwania zamieniać w klientów.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/5ee473047d874e58a504.jpg
-published: true
+published: false
+translation_key: gestione-google-maps-case-study-risultati
+slug: google-maps-case-study-wyniki
+preserve_html: false
+seo_title: 'Google Maps i Profil Firmy: case study +50% czatów'
 ---
 
 Nel panorama digitale odierno, non basta "esserci". Per un'attività locale – che si tratti di un singolo negozio o di una catena di punti vendita – la visibilità su Google Maps è il vero motore della crescita. Ma come si passa da una semplice bandierina sulla mappa a un flusso costante di appuntamenti e vendite?

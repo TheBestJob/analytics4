@@ -1,9 +1,13 @@
 ---
 title: E-commerce e dropshipping
-description: ''
+description: 'Case study dropshipping: focus su CPA target invece del solo ROAS. CPA
+  da ~24€ a sotto 10€, ROAS >900%. Perché i costi fissi cambiano la metrica giusta.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/11d822686eae58870e41.png
 published: true
+translation_key: ecommerce-dropshipping
+preserve_html: true
+seo_title: 'E-commerce e dropshipping: abbassare il CPA per aumentare i profitti'
 ---
 
 ## 

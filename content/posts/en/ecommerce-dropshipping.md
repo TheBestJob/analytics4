@@ -1,9 +1,12 @@
 ---
 title: 'E-commerce and dropshipping: lower target CPA to grow profit'
-description: 'Dropshipping case study: shift from ROAS-only thinking to target CPA. Cost per sale fell from about €24 to under €10 while ROAS stayed above 900%.'
+description: 'Dropshipping case study: shift from ROAS-only thinking to target CPA.
+  Cost per sale fell from about €24 to under €10 while ROAS stayed above 900%.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/11d822686eae58870e41.png
 published: true
+translation_key: ecommerce-dropshipping
+seo_title: 'E-commerce and dropshipping: lower target CPA to grow profit'
 ---
 
 ## How lowering target CPA increased profit: an out-of-the-box case study

@@ -1,9 +1,14 @@
 ---
 title: 'E-commerce Checkout: Which One Converts More? A Real-World Data Analysis (2024-2025)'
-description: ''
+description: 'Analiza checkout e-commerce: One-Step 52% z koszyka, Hybrid 1,95%, Multi-Step
+  15%. Dlaczego jeden krok wygrywa i jak uprościć ścieżkę zakupu.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/bbc5e071636f36ad109b.png
 published: true
+translation_key: checkout-e-commerce
+slug: kasa-e-commerce
+preserve_html: true
+seo_title: 'Checkout e-commerce: który konwertuje najlepiej? Analiza 2024–2025'
 ---
 
 ## Introduction: The Overlooked Key to E-commerce Success

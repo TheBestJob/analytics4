@@ -1,8 +1,17 @@
 [
   {
+    "slug": "google-maps-case-study-wyniki",
+    "title": "Google Maps i Profil Firmy: jak zamienić lokalne wyszukiwania w nowych klientów",
+    "description": "Case study Google Business Profile (Profil Firmy): +98% wskazówek dojazdu, +50% czatów WhatsApp, +41% wizyt na stronie. Jak zarządzać Google Maps, by lokalne wyszukiwania zamieniać w klientów.",
+    "date": "2026-02-19",
+    "image": "assets/blog/5ee473047d874e58a504.jpg",
+    "language": "pl",
+    "url": "Blog/pl/google-maps-case-study-wyniki/"
+  },
+  {
     "slug": "blog-item-a1994dc044c2001b30d9217f81880e62",
     "title": "📢 Maximize Your Success with Google Ads, Analytics, and Merchant Center",
-    "description": "",
+    "description": "🚀 Looking for a Web Marketing Agency to Manage Your Google Ads and Products? Are you a business looking to grow with Google Ads, Google Analytics, and Google…",
     "date": "2026-01-01",
     "image": "assets/blog/1e19fb2be54755d08343.jpg",
     "language": "pl",
@@ -11,7 +20,7 @@
   {
     "slug": "blog-item-a19bfe95bd600095037002d1060e80ea",
     "title": "AI w Google Ads 2026: dlaczego same narzędzia nie wystarczą",
-    "description": "",
+    "description": "Google Ads w 2026 roku to zupełnie inna platforma niż jeszcze kilka lat temu. Automatyzacja i sztuczna inteligencja przestały być „opcją” — stały się…",
     "date": "2026-01-01",
     "image": "assets/blog/1758211b1cfd249615d6.png",
     "language": "pl",
@@ -20,7 +29,7 @@
   {
     "slug": "blog-item-a19dbfd1161f00704fa68e32b1cc29c7",
     "title": "Dlaczego Twoja firma musi być na mapie?",
-    "description": "",
+    "description": "Google Business Profile i widoczność na Mapach to fundament lokalnego marketingu. Jak profil przekłada się na klientów i co optymalizować.",
     "date": "2026-01-01",
     "image": "assets/blog/d4b6077139ba536d8a51.png",
     "language": "pl",
@@ -29,34 +38,34 @@
   {
     "slug": "blog-item-a19dbffb03210069f8af44981842eaef",
     "title": "Twoja strona internetowa to Twój najlepszy handlowiec.",
-    "description": "",
+    "description": "Twoja strona internetowa to Twój najlepszy handlowiec. Czy na pewno zarabia, zamiast odstraszać? Wielu przedsiębiorców wpada w tę samą pułapkę: zamawiają…",
     "date": "2026-01-01",
     "image": "assets/blog/7d9ba270ebe8ddec4567.png",
     "language": "pl",
     "url": "Blog/pl/blog-item-a19dbffb03210069f8af44981842eaef/"
   },
   {
-    "slug": "budget-google-ads-ecommerce-quanto-serve",
+    "slug": "budget-google-ads-ecommerce-ile-potrzeba",
     "title": "Budget Google Ads: perché i consigli di Google non sempre portano risultati",
-    "description": "",
+    "description": "Case study: budżet 500 €/mies. w niszowym e-commerce. Google mówi „wystarczający”, rynek wymaga 3–4 tys. €. Dlaczego sugestie budżetu w Google Ads nie wystarczają do sprzedaży.",
     "date": "2026-01-01",
     "image": "assets/blog/999ad9db6bf895da2ab1.png",
     "language": "pl",
-    "url": "Blog/pl/budget-google-ads-ecommerce-quanto-serve/"
+    "url": "Blog/pl/budget-google-ads-ecommerce-ile-potrzeba/"
   },
   {
-    "slug": "checkout-e-commerce",
+    "slug": "kasa-e-commerce",
     "title": "E-commerce Checkout: Which One Converts More? A Real-World Data Analysis (2024-2025)",
-    "description": "",
+    "description": "Analiza checkout e-commerce: One-Step 52% z koszyka, Hybrid 1,95%, Multi-Step 15%. Dlaczego jeden krok wygrywa i jak uprościć ścieżkę zakupu.",
     "date": "2026-01-01",
     "image": "assets/blog/bbc5e071636f36ad109b.png",
     "language": "pl",
-    "url": "Blog/pl/checkout-e-commerce/"
+    "url": "Blog/pl/kasa-e-commerce/"
   },
   {
     "slug": "consent-mode-v2",
     "title": "Google Consent Mode V2: Obowiązkowy Przewodnik dla Zgodności z RODO, GTM i GA4",
-    "description": "",
+    "description": "Consent Mode V2 obowiązkowy w UE: 4 parametry (ad_user_data, ad_personalization, ad_storage, analytics_storage), Basic vs Advanced, wdrożenie GTM i modelowanie konwersji.",
     "date": "2026-01-01",
     "image": "assets/blog/6d40e9f74e22ea3c5ec2.png",
     "language": "pl",
@@ -65,64 +74,55 @@
   {
     "slug": "ecommerce-dropshipping",
     "title": "Jak obniżyć docelowy CPA i zwiększyć zyski: studium przypadku dla sukcesu w e-commerce i dropshippingu",
-    "description": "",
+    "description": "Case study dropshipping: fokus na CPA target zamiast samego ROAS. CPA z ~24 € poniżej 10 €, ROAS >900%. Dlaczego koszty stałe zmieniają właściwą metrykę w Google Ads.",
     "date": "2026-01-01",
     "image": "assets/blog/11d822686eae58870e41.png",
     "language": "pl",
     "url": "Blog/pl/ecommerce-dropshipping/"
   },
   {
-    "slug": "gestione-google-maps-case-study-risultati",
-    "title": "Google Maps e Profilo dell’Attività: Come Trasformare le Ricerche Locali in Nuovi Clienti (Case Study)",
-    "description": "",
-    "date": "2026-01-01",
-    "image": "assets/blog/5ee473047d874e58a504.jpg",
-    "language": "pl",
-    "url": "Blog/pl/gestione-google-maps-case-study-risultati/"
-  },
-  {
     "slug": "google-ads-grant",
     "title": "Analiza kampanii Google Ads Grant: Strategia, cierpliwość i namacalne rezultaty",
-    "description": "",
+    "description": "Case study Google Ads Grant: do 10 000 $/mies. dla organizacji non-profit. Polityki, testy A/B, CPC 6,27 $, 1,45K kliknięć. Strategia i realne wyniki.",
     "date": "2026-01-01",
     "image": "assets/blog/bb8f0384cbac0c85c8da.png",
     "language": "pl",
     "url": "Blog/pl/google-ads-grant/"
   },
   {
-    "slug": "lead-gen-vincente",
+    "slug": "lead-gen-zwycieski",
     "title": "Generowanie Leadów: Kiedy Inwestycja Się Opłaca. Studium Przypadku 206 tys. Kliknięć i Wyjątkowy ROI",
-    "description": "",
+    "description": "Case study lead gen: 206 000 kliknięć, 19 200 konwersji po 7,64 €, budżet z 2 tys. do 20 tys. €/mies. w 3 miesiące. Keywordy, segmentacja i UX strony.",
     "date": "2026-01-01",
     "image": "assets/blog/61c4bfd440f7e9ddb3c8.png",
     "language": "pl",
-    "url": "Blog/pl/lead-gen-vincente/"
+    "url": "Blog/pl/lead-gen-zwycieski/"
   },
   {
-    "slug": "lead-generation-b2b-salute-benessere-google-ads",
+    "slug": "lead-generation-b2b-zdrowie-wellness-google-ads",
     "title": "Lead Generation B2B nel Settore Salute e Benessere: Come Ottimizzare Google Ads per Risultati Reali",
-    "description": "",
+    "description": "Case study Lead Gen B2B (zdrowie i wellness): rejestracje jako główne konwersje, CPC −40%, +83% sprzedaży u powracających klientów, wartość konwersji 30 907 € w 5 miesięcy.",
     "date": "2026-01-01",
     "image": "assets/blog/6593bed54a55affbcdf6.png",
     "language": "pl",
-    "url": "Blog/pl/lead-generation-b2b-salute-benessere-google-ads/"
+    "url": "Blog/pl/lead-generation-b2b-zdrowie-wellness-google-ads/"
   },
   {
-    "slug": "offerta-promo-google-ads",
+    "slug": "oferta-promo-google-ads",
     "title": "Massimizza il tuo Successo con Google Ads, Analytics e Merchant Center",
-    "description": "",
+    "description": "Zarządzanie Google Ads, Analytics i Merchant Center. Oferta specjalna: wynagrodzenie proporcjonalne do wyników — bez stałych kosztów startowych.",
     "date": "2026-01-01",
     "image": "assets/blog/1e19fb2be54755d08343.jpg",
     "language": "pl",
-    "url": "Blog/pl/offerta-promo-google-ads/"
+    "url": "Blog/pl/oferta-promo-google-ads/"
   },
   {
-    "slug": "ristrutturazione-google-ads-roas-feed-ai",
+    "slug": "restrukturyzacja-google-ads-roas-feed-ai",
     "title": "Strategic Google Ads Restructure: 81K+ Sales & ROAS Growth. The E-commerce Secret in the AI Era",
-    "description": "",
+    "description": "Case study restrukturyzacji Google Ads: feed Merchant Center, assety AI-friendly i Target ROAS. 81,1 tys. sprzedaży, ROAS 6.66, CPA stabilny ~17,50 €.",
     "date": "2026-01-01",
     "image": "assets/blog/50e39a6af2e1d4585b2e.png",
     "language": "pl",
-    "url": "Blog/pl/ristrutturazione-google-ads-roas-feed-ai/"
+    "url": "Blog/pl/restrukturyzacja-google-ads-roas-feed-ai/"
   }
 ]

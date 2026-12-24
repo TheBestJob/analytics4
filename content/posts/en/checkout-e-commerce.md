@@ -1,9 +1,12 @@
 ---
 title: 'E-commerce checkout: which one converts more? Real data from 2024-2025'
-description: 'Checkout case study: one-step checkout converted 52% of carts, hybrid checkout only 1.95%. Why extra steps kill e-commerce sales.'
+description: 'Checkout case study: one-step checkout converted 52% of carts, hybrid
+  checkout only 1.95%. Why extra steps kill e-commerce sales.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/bbc5e071636f36ad109b.png
 published: true
+translation_key: checkout-e-commerce
+seo_title: 'E-commerce checkout: which one converts more? Real data from 2024-2025'
 ---
 
 ## Introduction: the overlooked key to e-commerce success

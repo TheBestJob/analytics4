@@ -1,9 +1,14 @@
 ---
-title: 'Google Maps and Business Profile: how to turn local searches into new customers (case study)'
-description: 'Google Business Profile case study: +98% direction requests, +50% WhatsApp chats and +41% website visits. How local searches become customers.'
+title: 'Google Maps and Business Profile: how to turn local searches into new customers
+  (case study)'
+description: 'Google Business Profile case study: +98% direction requests, +50% WhatsApp
+  chats and +41% website visits. How local searches become customers.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/5ee473047d874e58a504.jpg
 published: true
+translation_key: gestione-google-maps-case-study-risultati
+preserve_html: true
+seo_title: 'Google Maps & Business Profile: case study results'
 ---
 
 In today’s digital landscape, simply “being there” is not enough. For a local business — a single shop or a chain — visibility on Google Maps is the real growth engine. How do you move from a pin on the map to a steady flow of appointments and sales?

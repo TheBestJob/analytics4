@@ -28,6 +28,19 @@ content:
         label: Published
         type: boolean
         default: false
+      - name: slug
+        label: Public URL slug
+        type: string
+      - name: translation_key
+        label: Translation group
+        type: string
+      - name: preserve_html
+        label: Keep hand-tuned HTML
+        type: boolean
+        default: false
+      - name: seo_title
+        label: SEO title
+        type: string
       - name: body
         label: Article content
         type: rich-text
@@ -56,6 +69,19 @@ content:
         label: Pubblicato
         type: boolean
         default: false
+      - name: slug
+        label: Public URL slug
+        type: string
+      - name: translation_key
+        label: Translation group
+        type: string
+      - name: preserve_html
+        label: Keep hand-tuned HTML
+        type: boolean
+        default: false
+      - name: seo_title
+        label: SEO title
+        type: string
       - name: body
         label: Contenuto
         type: rich-text
@@ -84,6 +110,19 @@ content:
         label: Opublikowany
         type: boolean
         default: false
+      - name: slug
+        label: Public URL slug
+        type: string
+      - name: translation_key
+        label: Translation group
+        type: string
+      - name: preserve_html
+        label: Keep hand-tuned HTML
+        type: boolean
+        default: false
+      - name: seo_title
+        label: SEO title
+        type: string
       - name: body
         label: Treść artykułu
         type: rich-text
