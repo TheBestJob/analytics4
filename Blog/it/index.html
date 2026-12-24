@@ -1,56 +1,111 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="it">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="index,follow" name="robots"/>
-<title>Casi studio Google Ads e guide pratiche | Analytics 4</title>
-<meta content="Casi studio in italiano su Google Ads, GA4, checkout, Merchant Center e SEO locale. Numeri reali dei clienti Analytics 4." name="description"/>
-<link href="https://analytics4.online/Blog/it/" rel="canonical"/>
+<meta charset="utf-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Blog &amp; Insights | Analytics4</title>
 
-
-
-
-<link href="/assets/logo-analytics4.png" rel="icon" type="image/png"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
-:root{--orange:#FF6A00;--bg:#fff;--card:#fff;--text:#0a0a0a;--muted:#737373;--border:#e5e5e5;--header:#0a0a0a;--footer:#111}
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-a{color:inherit;text-decoration:none}.container{max-width:1100px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:100;background:var(--header);color:#fff}
-.header-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.2rem;color:#fff}.logo img{height:36px;width:auto}
-.lang{display:flex;gap:8px;font-size:.85rem}.lang a{padding:4px 8px;border-radius:6px;color:#a3a3a3}.lang a.active,.lang a:hover{background:var(--orange);color:#fff}
-.hero{padding:60px 0 40px;text-align:center}.hero h1{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;margin-bottom:12px}.hero p{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;padding:20px 0 60px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;transition:border-color .2s,box-shadow .2s;box-shadow:0 1px 3px rgba(0,0,0,.04)}.card:hover{border-color:var(--orange);box-shadow:0 8px 24px rgba(255,106,0,.12)}
-.card h2{font-size:1.1rem;font-weight:700;margin-bottom:8px}.card .date{font-size:.8rem;color:var(--muted);margin-bottom:10px}.card p{font-size:.9rem;color:var(--muted)}
-footer{background:var(--footer);padding:32px 0;text-align:center;color:#a3a3a3;font-size:.9rem}
-.footer-logo{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:8px;color:#fff;font-weight:700}.footer-logo img{height:22px}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0b0b0d;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    padding: 20px 5%;
+    border-bottom: 1px solid #333;
+}
+
+main {
+    max-width: 940px;
+    margin: 40px auto;
+    padding: 0 22px;
+}
+
+a {
+    color: #ff963c;
+}
+
+.lang {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin: 24px 0;
+}
+
+.lang [aria-current] {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.post {
+    display: block;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 18px 0;
+    text-decoration: none;
+    color: inherit;
+}
+
+.post:hover {
+    border-color: #ff963c;
+}
+
+.post img {
+    max-width: 200px;
+    width: 35%;
+    height: auto;
+    float: right;
+    margin-left: 20px;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+}
+
+article {
+    overflow-wrap: anywhere;
+}
+
+article h1 {
+    line-height: 1.2;
+}
+
+@media (max-width: 600px) {
+    .post img {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 15px;
+    }
+}
 </style>
-<link href="https://analytics4.online/Blog/pl/" hreflang="pl" rel="alternate"/><link href="https://analytics4.online/Blog/it/" hreflang="it" rel="alternate"/><link href="https://analytics4.online/Blog/en/" hreflang="en" rel="alternate"/><link href="https://analytics4.online/Blog/pl/" hreflang="x-default" rel="alternate"/><meta content="https://analytics4.online/Blog/it/" property="og:url"/><meta content="Casi studio Google Ads e guide pratiche | Analytics 4" property="og:title"/><meta content="Casi studio in italiano su Google Ads, GA4, checkout, Merchant Center e SEO locale. Numeri reali dei clienti Analytics 4." property="og:description"/><meta content="website" property="og:type"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Casi studio Google Ads e guide pratiche | Analytics 4", "description": "Casi studio in italiano su Google Ads, GA4, checkout, Merchant Center e SEO locale. Numeri reali dei clienti Analytics 4.", "url": "https://analytics4.online/Blog/it/", "inLanguage": "it", "isPartOf": {"@type": "WebSite", "name": "Analytics 4", "url": "https://analytics4.online/"}}</script></head>
+</head>
+
 <body>
-<header><div class="container header-inner">
-<a class="logo" href="/it/"><img alt="Analytics 4" src="/assets/logo-analytics4.png"/><span>Analytics 4</span></a>
-<div class="lang"><a href="/Blog/">PL</a><a class="active" href="/Blog/it/">IT</a><a href="/Blog/en/">EN</a></div>
-</div></header>
-<main class="container">
-<section class="hero"><h1>Casi studio &amp; best practice</h1><p>Articoli e risultati reali dei clienti Analytics 4.</p></section>
-<section class="grid">
-<a class="card" href="/Blog/lead-generation-b2b-salute-benessere-google-ads/"><div class="date">2026-06-15</div><h2>Lead Generation B2B: +83% vendite</h2><p>Tracking lead, CPC -40%, crescita fatturato wellness.</p></a>
-<a class="card" href="/Blog/budget-google-ads-ecommerce-quanto-serve/"><div class="date">2026-03-03</div><h2>Budget Google Ads per e-commerce</h2><p>Perché 300–500€/mese possono non bastare.</p></a>
-<a class="card" href="/Blog/gestione-google-maps-case-study-risultati/"><div class="date">2026-02-19</div><h2>Google Maps: +50% chat</h2><p>Case study Business Profile e lead locali.</p></a>
-<a class="card" href="/Blog/ristrutturazione-google-ads-roas-feed-ai/"><div class="date">2025-10-14</div><h2>Ristrutturazione Ads: ROAS 6.66</h2><p>Feed Merchant Center e campagne AI-friendly.</p></a>
-<a class="card" href="/Blog/consent-mode-v2/"><div class="date">2025-09-30</div><h2>Consent Mode V2 per GA4 e Ads</h2><p>Parametri GDPR – Basic vs Advanced.</p></a>
-<a class="card" href="/Blog/google-ads-grant/"><div class="date">2025-09-17</div><h2>Google Ads Grant 10.000$/mese</h2><p>Come usare al meglio i crediti Grant.</p></a>
-<a class="card" href="/Blog/ecommerce-dropshipping/"><div class="date">2025-09-16</div><h2>E-commerce e dropshipping: abbassare il CPA</h2><p>Riduzione CPA con ROAS elevato.</p></a>
-<a class="card" href="/Blog/checkout-e-commerce/"><div class="date">2020-04-07</div><h2>Checkout e-commerce: dati e consigli</h2><p>One Step vs Hybrid vs Multi-step.</p></a>
-<a class="card" href="/Blog/lead-gen-vincente/"><div class="date">2020-04-05</div><h2>Lead Gen: +900% budget, +19K conversioni</h2><p>Da 2K a 20K €/mese in 3 mesi.</p></a>
-<a class="card" href="/Blog/touchpoint-google-ads-e-meta/"><div class="date">2025-08-01</div><h2>Google Ads e Meta: touchpoint e attribuzione</h2><p>Analisi dei percorsi di conversione.</p></a>
-<a class="card" href="/Blog/strategia-lead-generation-certificazione-ambientale/"><div class="date">2025-07-01</div><h2>Lead gen B2B: certificazione ambientale</h2><p>Da download PDF a lead hard – case study.</p></a>
-</section>
+<header>
+<a href="../../">Analytics4</a>
+&nbsp;·&nbsp;
+<a href="../../Blog/">Blog</a>
+</header>
+
+<main>
+<nav class="lang">
+<a href="../../Blog/it/" aria-current="page">Italiano</a> <a href="../../Blog/en/">English</a> <a href="../../Blog/pl/">Polski</a>
+</nav>
+
+<h1>Blog & Insights</h1><a class="post" href="../blog-item-a1994dc044c2001b30d9217f81880e62/"><img alt="" src="../../assets/blog/1e19fb2be54755d08343.jpg"><h2>Massimizza il tuo Successo con Google Ads, Analytics e Merchant Center</h2><p></p><div style="clear:both"></div></a><a class="post" href="../budget-google-ads-ecommerce-quanto-serve/"><img alt="" src="../../assets/blog/999ad9db6bf895da2ab1.png"><h2>Budget Google Ads: perché i consigli di Google non sempre portano risultati</h2><p></p><div style="clear:both"></div></a><a class="post" href="../checkout-e-commerce/"><img alt="" src="../../assets/blog/bbc5e071636f36ad109b.png"><h2>Checkout e-commerce: quale converte di più? Analisi reale sui dati 2024-2025</h2><p></p><div style="clear:both"></div></a><a class="post" href="../consent-mode-spiegato-facile/"><img alt="" src="../../assets/blog/f5ee4719c93ccd51e5cc.webp"><h2>Banner Cookie e Consent Mode: La Guida Completa per il Tuo Sito Web</h2><p></p><div style="clear:both"></div></a><a class="post" href="../consent-mode-v2/"><img alt="" src="../../assets/blog/6d40e9f74e22ea3c5ec2.png"><h2>Google Consent Mode V2 : Guida Obbligatoria per Conformità GDPR, GTM e GA4</h2><p></p><div style="clear:both"></div></a><a class="post" href="../ecommerce---dropshopping/"><img alt="" src="../../assets/blog/11d822686eae58870e41.png"><h2>Come Abbassare il CPA Target per Aumentare i Profitti: Un Caso Studio &quot;Out of the Box&quot;</h2><p></p><div style="clear:both"></div></a><a class="post" href="../ecommerce-dropshipping/"><img alt="" src="../../assets/blog/11d822686eae58870e41.png"><h2>E-commerce e dropshipping</h2><p></p><div style="clear:both"></div></a><a class="post" href="../gestione-google-maps-case-study-risultati/"><img alt="" src="../../assets/blog/5ee473047d874e58a504.jpg"><h2>Google Maps e Profilo dell’Attività: Come Trasformare le Ricerche Locali in Nuovi Clienti (Case Study)</h2><p></p><div style="clear:both"></div></a><a class="post" href="../google-ads-grant/"><img alt="" src="../../assets/blog/bb8f0384cbac0c85c8da.png"><h2>Analisi di una Campagna Google Ads Grant: Strategia, Pazienza e Risultati Concreti</h2><p></p><div style="clear:both"></div></a><a class="post" href="../lead-gen-vincente/"><img alt="" src="../../assets/blog/61c4bfd440f7e9ddb3c8.png"><h2>Lead Generation: Quando l&#x27;Investimento Ripaga. Un Caso di Studio da 206K Clic e un ROI Eccezionale</h2><p></p><div style="clear:both"></div></a><a class="post" href="../lead-generation-b2b-salute-benessere-google-ads/"><img alt="" src="../../assets/blog/6593bed54a55affbcdf6.png"><h2>Lead Generation B2B nel Settore Salute e Benessere: Come Ottimizzare Google Ads per Risultati Reali</h2><p></p><div style="clear:both"></div></a><a class="post" href="../offerta-promo-google-ads/"><img alt="" src="../../assets/blog/1e19fb2be54755d08343.jpg"><h2>Massimizza il tuo Successo con Google Ads, Analytics e Merchant Center</h2><p></p><div style="clear:both"></div></a><a class="post" href="../ristrutturazione-google-ads-roas-feed-ai/"><img alt="" src="../../assets/blog/50e39a6af2e1d4585b2e.png"><h2>Ristrutturazione Strategica Google Ads: Oltre 81K Vendite e ROAS in Crescita. Il Segreto per E-commerce e Aziende nell&#x27;Era dell&#x27;Intelligenza Artificiale</h2><p></p><div style="clear:both"></div></a><a class="post" href="../strategia-lead-generation-certificazione-ambientale/"><img alt="" src="../../assets/blog/da03405578d6c279617c.png"><h2>🌿 Rivoluzione Verde nel B2B: Strategie di Lead Generation per Aziende di Certificazione Ambientale e Finanziamenti</h2><p></p><div style="clear:both"></div></a><a class="post" href="../touchpoint-google-ads-e-meta/"><img alt="" src="../../assets/blog/3b12586cc19d16b4d424.jpg"><h2>Google Ads e Meta: spreco di soldi o investimento strategico? Analisi reale sui percorsi di attribuzione</h2><p></p><div style="clear:both"></div></a>
 </main>
-<footer><div class="container"><div class="footer-logo"><img alt="" src="/assets/logo-analytics4.png"/> Analytics 4</div>
-<p>© Analytics 4 · stefano@analytics4.online · +39 347 198 8894</p></div></footer>
-</body></html>
+</body>
+</html>

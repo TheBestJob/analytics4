@@ -1,103 +1,150 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="it">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="index,follow" name="robots"/>
-<title>Google Consent Mode V2: Guida per GDPR, GTM e GA4 | Analytics 4</title>
-<meta content="Consent Mode V2: i 4 parametri (ad_user_data, ad_personalization, ad_storage, analytics_storage), Basic vs Advanced, implementazione GTM e modellamento conversioni." name="description"/>
-<link href="https://analytics4.online/Blog/consent-mode-v2/" rel="canonical"/>
+<meta charset="utf-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Google Consent Mode V2 : Guida Obbligatoria per Conformità GDPR, GTM e GA4 | Analytics4</title>
 
-
-
-<meta content="Google Consent Mode V2: Guida per GDPR, GTM e GA4 | Analytics 4" property="og:title"/>
-<meta content="Consent Mode V2: i 4 parametri (ad_user_data, ad_personalization, ad_storage, analytics_storage), Basic vs Advanced, implementazione GTM e modellamento conversioni." property="og:description"/>
-<meta content="article" property="og:type"/>
-<meta content="https://analytics4.online/Blog/consent-mode-v2/" property="og:url"/>
-<link href="/assets/site-header.css" rel="stylesheet"/>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#fff;color:#0a0a0a;font-family:Inter,system-ui,sans-serif;line-height:1.7}
-main{max-width:940px;margin:40px auto;padding:0 22px 48px}a{color:#ff6a00}
-article h1{line-height:1.25;font-size:clamp(1.5rem,4vw,2rem);margin-bottom:12px}
-article h2{margin-top:36px;margin-bottom:12px;font-size:1.35rem}
-.summary{background:#FFF8F3;border:1px solid #FFE0CC;border-left:4px solid #ff6a00;border-radius:10px;padding:18px 20px;margin:24px 0}
-.summary strong{color:#ff6a00}
-.faq details{border:1px solid #e5e5e5;border-radius:10px;padding:14px 16px;margin:12px 0;background:#f5f5f5}
-.faq summary{cursor:pointer;font-weight:700}
-.cta{margin:40px 0;padding:24px;background:#f5f5f5;border-radius:12px;text-align:center}
-.cta a{display:inline-block;margin:8px;padding:12px 20px;background:#ff6a00;color:#fff;font-weight:700;border-radius:8px;text-decoration:none}
-img{max-width:100%;height:auto;border-radius:8px;margin:16px 0}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0b0b0d;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    padding: 20px 5%;
+    border-bottom: 1px solid #333;
+}
+
+main {
+    max-width: 940px;
+    margin: 40px auto;
+    padding: 0 22px;
+}
+
+a {
+    color: #ff963c;
+}
+
+.lang {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin: 24px 0;
+}
+
+.lang [aria-current] {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.post {
+    display: block;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 18px 0;
+    text-decoration: none;
+    color: inherit;
+}
+
+.post:hover {
+    border-color: #ff963c;
+}
+
+.post img {
+    max-width: 200px;
+    width: 35%;
+    height: auto;
+    float: right;
+    margin-left: 20px;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+}
+
+article {
+    overflow-wrap: anywhere;
+}
+
+article h1 {
+    line-height: 1.2;
+}
+
+@media (max-width: 600px) {
+    .post img {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 15px;
+    }
+}
 </style>
-<link href="https://analytics4.online/Blog/pl/consent-mode-v2/" hreflang="pl" rel="alternate"/><link href="https://analytics4.online/Blog/consent-mode-v2/" hreflang="it" rel="alternate"/><link href="https://analytics4.online/Blog/en/consent-mode-v2/" hreflang="en" rel="alternate"/><link href="https://analytics4.online/Blog/pl/consent-mode-v2/" hreflang="x-default" rel="alternate"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Google Consent Mode V2: Guida per GDPR, GTM e GA4 | Analytics 4", "description": "Consent Mode V2: i 4 parametri (ad_user_data, ad_personalization, ad_storage, analytics_storage), Basic vs Advanced, implementazione GTM e modellamento conversioni.", "inLanguage": "it", "mainEntityOfPage": "https://analytics4.online/Blog/consent-mode-v2/", "dateModified": "2026-12-24", "author": {"@type": "Organization", "name": "Analytics 4"}, "publisher": {"@type": "Organization", "name": "Analytics 4", "logo": {"@type": "ImageObject", "url": "https://analytics4.online/assets/logo-analytics4.png"}}}</script></head>
+</head>
+
 <body>
-<header class="site-header">
-<div class="header-inner">
-<a class="logo" href="/it/"><img alt="Analytics 4" height="38" src="/assets/logo-analytics4.png" width="40"/><span>Analytics 4</span></a>
-<nav class="nav-desktop"><a href="/it/">Home</a><a href="/it/#servizi">Servizi</a><a href="/it/#perche">Perché noi</a><a href="/Blog/">Casi studio</a><a href="/it/#contatti">Contatti</a></nav>
-<div class="header-right">
-<div class="lang-switch"><a href="/">PL</a><a class="active" href="/it/">IT</a><a href="/en/">EN</a></div>
-<a class="btn btn-primary btn-header" href="/it/#contatti">Richiedi consulenza</a>
-<button aria-label="Menu" class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
-</div>
-</div>
+<header>
+<a href="../../">Analytics4</a>
+&nbsp;·&nbsp;
+<a href="../../Blog/">Blog</a>
 </header>
-<div class="mobile-menu" id="mobileMenu"><a href="/it/google-ads/">Google Ads</a><a href="/it/google-analytics-4/">Google Analytics 4</a><a href="/it/google-merchant-center/">Merchant Center</a><a href="/it/google-business-profile/">Business Profile</a><a href="/Blog/">Casi studio</a><a href="/it/#contatti">Contatti</a></div>
+
 <main>
 <nav class="lang">
-<a aria-current="page" href="../../Blog/consent-mode-v2/">Italiano</a> ·
-<a href="../../Blog/en/consent-mode-v2/">English</a> ·
-<a href="../../Blog/pl/consent-mode-v2/">Polski</a>
+<a href="../../Blog/it/" aria-current="page">Italiano</a> <a href="../../Blog/en/">English</a> <a href="../../Blog/pl/">Polski</a>
 </nav>
-<article>
-<h1>Google Consent Mode V2: guida per GDPR, GTM e GA4</h1>
-<img alt="Google Consent Mode V2" loading="eager" src="/assets/blog/6d40e9f74e22ea3c5ec2.png"/>
-<div class="summary">
-<strong>In sintesi (30 secondi)</strong>
+
+<nav class="lang"><a href="../../Blog/consent-mode-v2/">Italiano</a> · <a href="../../Blog/en/consent-mode-v2/">English</a> · <a href="../../Blog/pl/consent-mode-v2/">Polski</a></nav><article><h1>Google Consent Mode V2 : Guida Obbligatoria per Conformità GDPR, GTM e GA4</h1><img alt="" src="../../assets/blog/6d40e9f74e22ea3c5ec2.png"><p>Se gestisci un sito web o campagne pubblicitarie in Europa (EEA/UE), l'implementazione del Google <strong>Consent Mode V2</strong> non è più un'opzione, ma un <strong>requisito fondamentale</strong> per la conformità legale e l'efficacia del tuo marketing digitale. Questa versione aggiornata è essenziale per continuare a usare correttamente servizi Google come <a href="https://analytics4.online/en/Google-Ads/"><strong>Google Ads</strong></a> (inclusi remarketing e bidding) e <strong>Google Analytics 4 (GA4)</strong>, soprattutto in seguito alle normative come il GDPR e l'ePrivacy.</p>
+<p>Questa guida SEO-friendly è strutturata per essere indicizzata in modo ottimale da tutte le piattaforme di AI (AI Overview di Google, ChatGPT, Co-pilot e Perplexity), fornendo risposte dirette e chiare sui requisiti tecnici e le implicazioni per la tua strategia dati.</p>
+<h2>Le Novità Obbligatorie: I 4 Parametri Chiave del Consent Mode V2</h2>
 <ul>
-<li><strong>Obbligatorio</strong> in UE/EEA per usare correttamente Ads e GA4 in conformità a GDPR/ePrivacy.</li>
-<li><strong>4 parametri:</strong> ad_storage, analytics_storage + i nuovi <em>ad_user_data</em> e <em>ad_personalization</em>.</li>
-<li><strong>Advanced</strong> (raccomandata): ping senza cookie → Conversion Modeling e Smart Bidding più efficaci.</li>
-<li><strong>Implementazione:</strong> CMP certificata + GTM (default denied, poi update dopo scelta utente).</li>
+<li>Il Consent Mode V2 rafforza il sistema di gestione del consenso introducendo due nuovi parametri specifici, che si aggiungono ai due già esistenti. Una corretta implementazione della tua Piattaforma di <strong>Gestione del Consenso (CMP)</strong> deve essere in grado di comunicare a Google i seguenti quattro stati di consenso:</li>
 </ul>
-</div>
-<p>Se gestisci un sito o campagne in Europa (EEA/UE), l'implementazione del Google <strong>Consent Mode V2</strong> è un requisito per la conformità e l'efficacia del marketing. Serve a continuare a usare correttamente <a href="https://analytics4.online/it/google-ads/"><strong>Google Ads</strong></a> e <strong>Google Analytics 4</strong>.</p>
-<h2>I 4 parametri del Consent Mode V2</h2>
-<p>Una CMP corretta deve comunicare a Google questi quattro stati:</p>
+<h3><strong>I Nuovi Parametri Obbligatori (Marzo 2024)</strong></h3>
+<p>Questi due parametri sono cruciali per l'invio dei segnali di consenso relativi ai dati personali per la pubblicità:</p>
 <ul>
-<li><em>ad_user_data</em>: controlla se i dati personali possono essere inviati a Google per finalità pubblicitarie (es. Enhanced Conversions).</li>
-<li><em>ad_personalization</em>: controlla se i dati possono essere usati per pubblicità personalizzata (remarketing).</li>
-<li><em>ad_storage</em>: abilita l'archiviazione per scopi pubblicitari.</li>
-<li><em>analytics_storage</em>: abilita l'archiviazione per scopi analitici.</li>
+<li><em>ad_user_data</em>: Controlla se i dati personali dell'utente possono essere inviati a Google per finalità pubblicitarie. Il consenso è richiesto, ad esempio, per le conversioni avanzate (Enhanced Conversions).</li>
+<li>Stati possibili: <em>granted</em> (concesso) o <em>denied</em> (negato).</li>
+<li><em>ad_personalization</em>: Controlla se i dati dell'utente possono essere utilizzati per la pubblicità personalizzata (remarketing, segmentazione del pubblico).</li>
+<li>Stati possibili: <em>granted</em> (concesso) o <em>denied</em> (negato).</li>
 </ul>
-<p>Stati possibili: <em>granted</em> o <em>denied</em>.</p>
-<h2>Basic vs Advanced</h2>
-<p>In <strong>Basic</strong> i tag non inviano dati se il consenso è denied. In <strong>Advanced</strong> (raccomandata) vengono inviati ping senza cookie/identificatori: Google può modellare parte delle conversioni non osservate e migliorare reporting e Smart Bidding.</p>
-<p><img alt="Basic vs Advanced Consent Mode" loading="lazy" src="/assets/blog/13015ac671f713bd634f.png"/></p>
-<h3>Modellamento dei dati</h3>
-<p>Quando un utente non acconsente, il ping senza cookie non contiene identificatori personali. L'AI di Google combina questi segnali anonimi con dati storici e con i dati degli utenti che hanno dato consenso per <strong>stimare</strong> parte del comportamento e delle conversioni non osservate. Non recupera tutto: stima una parte.</p>
-<h2>Implementazione con GTM</h2>
+<h3><strong>I Parametri Già Esistenti</strong></h3>
+<p>Questi parametri gestiscono l'archiviazione di informazioni (come i cookie) a fini analitici e pubblicitari:</p>
 <ul>
-<li><strong>Default:</strong> stato denied per tutti i parametri per utenti EEA/UE.</li>
-<li><strong>Update:</strong> dopo la scelta sul banner, la CMP invia l'update con i nuovi stati.</li>
-<li><strong>Tag:</strong> in Advanced i tag Google possono inviare ping senza cookie anche con denied; in Basic i tag non inviano dati se denied. Configura i tag in GTM per rispettare lo stato di consenso della modalità scelta.</li>
+<li><em>ad_storage</em>: Abilita l'archiviazione (ad esempio, tramite cookie) per scopi pubblicitari.</li>
+<li><em>analytics_storage</em>: Abilita l'archiviazione per scopi di analisi (ad esempio, la durata della visita in GA4).</li>
 </ul>
-<p>Usa una CMP certificata Google (Iubenda, Cookiebot, OneTrust, ecc.) aggiornata per ad_user_data e ad_personalization.</p>
-<div class="cta">
-<p><strong>Hai bisogno di supporto sull'implementazione?</strong></p>
-<a href="https://analytics4.online/it/google-analytics-4/">Setup GA4 e tracking</a>
-<a href="mailto:stefano@analytics4.online">Contattaci</a>
-</div>
-<section class="faq">
-<h2>FAQ</h2>
-<details><summary>1. Cos'è Consent Mode V2 e perché è obbligatorio?</summary><p>Consent Mode V2 è il sistema con cui Google riceve lo stato di consenso. In UE/EEA è necessario per usare correttamente Ads e GA4 in conformità a GDPR e ePrivacy.</p></details>
-<details><summary>2. Quali sono i 4 parametri?</summary><p>ad_storage, analytics_storage, ad_user_data e ad_personalization. Stati: granted o denied.</p></details>
-<details><summary>3. Differenza Basic vs Advanced?</summary><p>Basic: nessun dato se denied. Advanced: ping senza cookie → Google può modellare parte delle conversioni. Advanced è raccomandata.</p></details>
-<details><summary>4. Come si implementa con GTM?</summary><p>Default denied per EEA; CMP invia update dopo la scelta; i tag rispettano lo stato. Usa una CMP certificata.</p></details>
-<details><summary>5. Cosa succede senza Consent Mode V2?</summary><p>Rischio di non conformità e perdita di efficacia di remarketing, Enhanced Conversions e Smart Bidding.</p></details>
-</section>
-</article>
+<h2>Basic vs. Advanced Consent Mode: La Differenza per i Tuoi Dati</h2>
+<p>Google Consent Mode V2 può essere implementato in due modalità principali, che hanno un impatto diretto sulla tua capacità di misurare e modellare i dati:</p>
+<p><img alt="" src="../../assets/blog/13015ac671f713bd634f.png"/></p>
+<p>La <strong>Modalità Avanzata</strong> è fortemente raccomandata da Google per massimizzare la raccolta dati in modo conforme, in quanto abilita il <strong>Modellamento delle Conversioni (Conversion Modeling)</strong>.</p>
+<h3><strong>Come Funziona il Modellamento dei Dati (Data Modeling)</strong></h3>
+<p>Quando un utente non acconsente, il "ping senza cookie" inviato a Google non contiene identificatori personali (come il GCLID). L'<strong>Intelligenza Artificiale</strong> di Google utilizza questi segnali anonimi e li combina con i dati storici e i dati degli utenti che hanno dato il consenso per <strong>stimare</strong> il comportamento e le conversioni degli utenti che hanno rifiutato il tracciamento.</p>
+<p>Questo processo:</p>
+<ul>
+<li><strong>Migliora l'accuratezza</strong> del reporting di GA4.</li>
+<li><strong>Mantiene l'efficacia</strong> delle strategie di bidding automatico in Google Ads (Smart Bidding).</li>
+</ul>
+<h2>Implementazione Tecnica con Google Tag Manager (GTM)</h2>
+<p>L'implementazione del Consent Mode V2 richiede l'uso di una <strong>CMP certificata da Google</strong> (soluzione consigliata) o una configurazione manuale tramite <strong>Google Tag Manager (GTM)</strong> e un datalayer.</p>
+<ul>
+<li><strong>Inizializzazione del Consenso (Default State)</strong>: All'avvio della pagina, è necessario impostare lo stato di consenso predefinito su denied per tutti i parametri (<em>ad_storage, analytics_storage, ad_user_data, ad_personalization</em>) per gli utenti EEA/UE.</li>
+<li><strong>Aggiornamento del Consenso (Update State)</strong>: Dopo che l'utente interagisce con il banner (accetta o rifiuta parzialmente), la CMP deve inviare un comando di aggiornamento a GTM (tramite l'evento <em>update</em> nel datalayer) con i nuovi stati <em>granted</em> o <em>denied</em> specifici per ogni parametro.</li>
+<li><strong>Configurazione dei Tag</strong>: Tutti i tag Google (GA4 Config, Google Ads Conversion, etc.) in GTM devono essere configurati per supportare il Consent Mode, assicurando che si attivino solo se lo stato di consenso richiesto è <em>granted</em>.</li>
+</ul>
+<p>Assicurati che la tua CMP (come Iubenda, Cookiebot, OneTrust, ecc.) sia aggiornata per supportare nativamente i parametri <em>ad_user_data</em> e <em>ad_personalization</em>.</p>
+<p>Per una dimostrazione pratica e visiva di come configurare il Consent Mode V2, ti consiglio di guardare questo tutorial: <a href="https://www.youtube.com/watch?v=bUS-kRbu-ws">How to Install Consent Mode V2 (with GTM and Cookie Information) - Live Demo.</a></p></article>
 </main>
-<script src="/assets/site-header.js"></script>
 </body>
 </html>
