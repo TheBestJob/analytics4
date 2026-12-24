@@ -1,119 +1,119 @@
 ---
-title: 'Budget Google Ads: perché i consigli di Google non sempre portano risultati'
-description: ''
+title: 'Google Ads budget for e-commerce: why Google’s advice is not always enough'
+description: 'Niche e-commerce case study: a €500/month Google Ads budget looked sufficient in the platform, but the market needed €3,000–€4,000 for stable sales.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/999ad9db6bf895da2ab1.png
 published: true
 ---
 
-Quando si avvia una campagna su **[Google Ads](https://analytics4.online/en/google-ads-promotional-offer/)**, una delle prime indicazioni che vengono fornite riguarda il budget consigliato.
+When a [Google Ads](https://analytics4.online/en/google-ads/) campaign starts, one of the first recommendations is the suggested budget.
 
-Molti imprenditori si chiedono se questi suggerimenti siano davvero affidabili e sufficienti per ottenere risultati concreti.
+Many founders ask whether those suggestions are reliable and enough to produce real results.
 
-In questo articolo racconto un caso reale per spiegare **perché un budget può essere tecnicamente “sufficiente” per Google, ma insufficiente per il mercato.**
+This article uses a real case to explain **why a budget can be technically “sufficient” for Google and still insufficient for the market.**
 
-## Il contesto: e-commerce di nicchia e budget limitato
+## The context: niche e-commerce and a limited budget
 
-Il progetto riguarda un e-commerce nel settore abbigliamento, ma in una **nicchia molto specifica**.  
-Il budget stabilito dal cliente era di **500 € al mese**, mantenuto costante per circa **un anno**.
+The project was an apparel e-commerce store in a **very specific niche**.  
+The client set a budget of **€500 per month** and kept it stable for about **one year**.
 
-Non si è trattato di un test occasionale, ma di un lavoro continuativo, con analisi e ottimizzazioni costanti.
+This was not a short test. It was continuous work, with ongoing analysis and optimisation.
 
-## I dati delle campagne: segnali positivi, ma vendite ferme
+## Campaign data: positive signals, stalled sales
 
-Dal punto di vista operativo, le campagne erano impostate correttamente.
+Operationally, the campaigns were set up correctly.
 
-### **Performance del traffico a pagamento**
+### **Paid traffic performance**
 
-* Le sessioni provenienti dalle campagne avevano:
-* durata media tra **1,5 e 2 minuti**;
-* coinvolgimento medio **superiore al 70%**.
+* Sessions from the campaigns had:
+* average duration of **1.5 to 2 minutes**;
+* average engagement **above 70%**.
 
-Incrociando i dati con [**Microsoft Clarity**](https://clarity.microsoft.com/), emergeva che:
+Cross-checking with [**Microsoft Clarity**](https://clarity.microsoft.com/) showed that:
 
-* la permanenza media complessiva sul sito era di circa **30 secondi**;
-* lo **scroll medio era del 39%**.
-* Questo indicava che il **traffico a pagamento** performava meglio di altre sorgenti, non peggio.
+* overall average time on site was about **30 seconds**;
+* **average scroll depth was 39%**.
+* Paid traffic was performing better than other sources, not worse.
 
-### **Indicatori forniti da Google Ads**
+### **Google Ads indicators**
 
-Anche i numeri mostrati dalla piattaforma sembravano rassicuranti:
+The platform numbers also looked reassuring:
 
-* **quota impressioni persa per budget sotto il 10%;**
-* **quota impressioni sulla rete di ricerca intorno al 35%.**
+* **impression share lost to budget below 10%;**
+* **search impression share around 35%.**
 
-In sintesi: secondo Google, il budget era adeguato alla situazione.
+In short: according to Google, the budget fitted the situation.
 
-## Ottimizzazione tecnica: nessun problema evidente
+## Technical optimisation: no obvious bottleneck
 
-Dal lato tecnico:
+On the technical side:
 
-* parole chiave costantemente monitorate e pulite;
-* esclusione dei siti non pertinenti;
-* percorso di **checkout in un solo passaggio**, quindi semplice.
+* keywords were monitored and cleaned continuously;
+* irrelevant sites were excluded;
+* the **checkout was a single step**, so the path was simple.
 
-Non c’erano colli di bottiglia evidenti nel processo di acquisto.
+There was no obvious bottleneck in the purchase flow.
 
-Eppure, il risultato restava invariato: **molti carrelli, poche vendite concluse**.
+The result still did not change: **many carts, few completed sales**.
 
-## L’analisi di mercato cambia la prospettiva
+## Market analysis changes the picture
 
-A quel punto è stato necessario uscire dalla sola lettura dei dati di piattaforma e analizzare il mercato nel suo insieme.
+At that point it was necessary to look beyond platform data and analyse the market as a whole.
 
-Come supporto è stato utilizzato anche **ChatGPT**, non come verità assoluta, ma come strumento di orientamento.
+**ChatGPT** was also used as a support tool, not as absolute truth, but as a way to orient the analysis.
 
-### **Stima dei budget nel settore specifico**
+### **Budget estimates in this niche**
 
-L’analisi ha evidenziato che, in quella nicchia:
+The analysis showed that, in that niche:
 
-* **600 € al mese** possono essere un minimo iniziale per una startup, limitato ai **primi 2–3 mesi**;
-* per ottenere risultati economici stabili, il **budget realistico sale a 3.000–4.000 € al mese.**
+* **€600 per month** can be a starting minimum for a startup, limited to the **first 2–3 months**;
+* for stable commercial results, a **realistic budget rises to €3,000–€4,000 per month.**
 
-Il progetto analizzato era quindi **ampiamente sotto soglia**, nonostante una strategia corretta.
+The project was therefore **well below the threshold**, even with a correct strategy.
 
-## Perché Google dice che il budget è sufficiente?
+## Why does Google say the budget is sufficient?
 
-Qui nasce la domanda centrale.
+This is the central question.
 
-Google valuta il budget in relazione:
+Google evaluates budget against:
 
-* al numero di aste disponibili,
-* alla concorrenza stimata,
-* ai dati storici della piattaforma.
+* the number of available auctions,
+* estimated competition,
+* the platform’s historical data.
 
-Questo significa che un budget può essere **sufficiente per partecipare alle aste**, ma **non sufficiente per vincerle abbastanza spesso** da generare vendite costanti.
+A budget can be **enough to enter auctions**, but **not enough to win them often enough** to generate steady sales.
 
-In mercati molto competitivi, questo scarto diventa decisivo.
+In highly competitive markets, that gap becomes decisive.
 
-## La concorrenza reale negli e-commerce oggi
+## Real e-commerce competition today
 
-Il mercato non è composto solo da piccoli brand.
+The market is not made up of small brands alone.
 
-Un e-commerce oggi compete anche con grandi player come:
+An e-commerce store now competes with large players such as:
 
 * **Amazon**
 * **eBay**
 * **Etsy**
 
-Questi attori erodono quote di mercato e alzano continuamente il costo dell’attenzione dell’utente.
+These players take market share and keep raising the cost of user attention.
 
-## La vera lezione: investire con consapevolezza
+## The real lesson: invest with a clear view of the market
 
-Il punto non è dire che **Google Ads non funziona**, né che i consigli di Google siano inutili.  
-La lezione è un’altra.
+The point is not that **Google Ads does not work**, or that Google’s advice is useless.  
+The lesson is different.
 
-Oggi:
+Today:
 
-* **300–500 € al mese non sono più sufficienti in molti settori**, soprattutto in ambito e-commerce;
-* anche una strategia ben costruita può fallire se il budget non è allineato al mercato.
+* **€300–€500 per month is no longer enough in many sectors**, especially e-commerce;
+* even a well-built strategy can fail if the budget is not aligned with the market.
 
-## Cosa dovrebbe fare un imprenditore prima di investire
+## What a founder should do before investing
 
-Prima di iniziare a fare pubblicità online è fondamentale:
+Before starting online advertising, it is essential to:
 
-* scegliere un professionista competente;
-* avere un sito chiaro, veloce e facile da usare;
-* valutare se il budget disponibile è coerente con gli obiettivi reali.
+* choose a competent specialist;
+* have a clear, fast, easy-to-use website;
+* check whether the available budget matches the real goals.
 
-Essere presenti su Google è importante.  
-Ma è **meglio esserci nel modo giusto**, con numeri sostenibili, piuttosto che esserci parzialmente e attribuire il mancato risultato allo strumento sbagliato.
+Being present on Google matters.  
+It is **better to be there in the right way**, with sustainable numbers, than to be only partly present and blame the wrong tool for the missing result.

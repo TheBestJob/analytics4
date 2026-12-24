@@ -1,81 +1,70 @@
 ---
-title: 'Google Maps e Profilo dell’Attività: Come Trasformare le Ricerche Locali in
-  Nuovi Clienti (Case Study)'
-description: ''
+title: 'Google Maps and Business Profile: how to turn local searches into new customers (case study)'
+description: 'Google Business Profile case study: +98% direction requests, +50% WhatsApp chats and +41% website visits. How local searches become customers.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/5ee473047d874e58a504.jpg
 published: true
 ---
 
-Nel panorama digitale odierno, non basta "esserci". Per un'attività locale – che si tratti di un singolo negozio o di una catena di punti vendita – la visibilità su Google Maps è il vero motore della crescita. Ma come si passa da una semplice bandierina sulla mappa a un flusso costante di appuntamenti e vendite?
+In today’s digital landscape, simply “being there” is not enough. For a local business — a single shop or a chain — visibility on Google Maps is the real growth engine. How do you move from a pin on the map to a steady flow of appointments and sales?
 
-In questo articolo esploreremo l’importanza di Google Maps e del Profilo dell’Attività (ex Google My Business) e, dati alla mano, vi mostreremo come una gestione professionale possa cambiare radicalmente le sorti della vostra presenza online.
+This article covers Google Maps and the Business Profile (formerly Google My Business) and, with real numbers, shows how professional management can change local presence.
 
-## Cos'è Google Maps e il Profilo dell’Attività su Google?
+## What are Google Maps and the Google Business Profile?
 
-Google Maps è molto più di un navigatore: è il motore di ricerca locale più utilizzato al mondo. Quando un utente cerca "dentista vicino a me" o "miglior negozio di arredamento", Google mostra i risultati basandosi sulla pertinenza e sulla vicinanza.
+Google Maps is more than a navigator: it is the world’s most used local search engine. When someone searches for “dentist near me” or “best furniture shop”, Google ranks results by relevance and proximity.
 
-Il Profilo dell’Attività su Google è la "carta d’identità" digitale della tua azienda. È qui che i clienti trovano i tuoi orari, le foto, le recensioni e, soprattutto, i pulsanti per interagire con te. Gestire correttamente questo profilo non significa solo inserire i dati corretti, ma ottimizzarli costantemente per battere la concorrenza.
+The Google Business Profile is the company’s digital identity card. Customers find hours, photos, reviews and, above all, the buttons to contact you. Managing the profile well means more than entering correct data. It means optimising it continuously to beat local competitors.
 
-## Dall'Interesse alla Conversione: L'Analisi del Nostro Successo
+## From interest to conversion: our case study
 
-## 
+We share results from a recent case study (a dental practice in Verona), looking at December 2025 and January 2026. The numbers show how a business can move from curiosity to a conscious choice.
 
-Vogliamo condividere con voi i risultati ottenuti da uno dei nostri ultimi casi studio (un prestigioso studio dentistico a Verona), analizzando i dati tra dicembre 2025 e gennaio 2026. Questi numeri dimostrano come un'attività possa evolvere da "curiosità" a "scelta consapevole".
+![Google Maps statistics December 2025](/analytics4/assets/blog/5f3824e98a9539a26fc8.jpg)
 
-![statistiche-google-maps-dicembre-2025](/analytics4/assets/blog/5f3824e98a9539a26fc8.jpg)
+### **Phase 1: build authority and visibility (December 2025)**
 
-### **Fase 1: Creare Autorità e Visibilità (Dicembre 2025)**
+In the first month of focused management, direct interaction rose sharply:
 
-### 
+* +98% direction requests (113 people decided to visit the practice).
+* +47% website visits from the Google profile.
+* +12% direct calls from the Call button.
 
-Nel primo mese di gestione mirata, abbiamo registrato un'impennata incredibile nell'interazione diretta:
+The first goal was to become known and bring people physically to the client’s door.
 
-* +98% di richieste di indicazioni stradali (113 persone hanno deciso di venire fisicamente in studio).
-* +47% di visite al sito web dal profilo Google.
-* +12% di telefonate dirette tramite il tasto "Chiama".
+### **Phase 2: qualify traffic and build loyalty (January 2026)**
 
-In questa fase, l'obiettivo primario era farsi conoscere e portare fisicamente le persone "alla porta" del cliente.
+In the second month the strategy tightened. User behaviour shifted from looking for information to converting:
 
-### **Fase 2: Qualificare il Traffico e Fidelizzare (Gennaio 2026)**
+Calls kept growing (+10%): 31 direct contacts.
 
-### 
+WhatsApp chat clicks rose +50%: a sign of more immediate communication.
 
-Nel secondo mese, la strategia si è affinata. Abbiamo notato un cambio di comportamento degli utenti estremamente positivo, passando dalla ricerca di informazioni alla conversione diretta:
+Website visits grew again (+41%): 79 targeted visits.
 
-Telefonate in ulteriore crescita (+10%): 31 contatti diretti.
+Note: direction requests fell 38%, but direct contacts (calls and chats) increased. Traffic became more qualified: people no longer needed to “see where you are”; they were ready to book.
 
-Clic per la chat WhatsApp volati a +50%: segno di una comunicazione più immediata.
+![Google interactions report January 2026](/analytics4/assets/blog/e058f18889942b2fe091.jpg)
 
-Visite al sito web cresciute ancora (+41%): 79 visite mirate.
+## Brand strength: not only “what”, but “who”
 
-Nota analitica: Nonostante le indicazioni stradali siano diminuite del 38%, i contatti diretti (chiamate e chat) sono aumentati. Questo indica che il traffico è diventato più qualificato: le persone non hanno più bisogno di "vedere dove sei", ma sono pronte a prenotare un appuntamento.
+One of the most useful parts of the work is keyword analysis. At first, search volume was dominated by generic terms:
 
-![report-interazioni-google-gennaio-2026](/analytics4/assets/blog/e058f18889942b2fe091.jpg)
+* dentist verona (190 searches)
+* dental practice verona (54 searches)
 
-## La Forza del Brand: Non solo "Cosa", ma "Chi"
+As the online presence consolidated, searches for the brand name grew strongly.
 
-## 
+The strongest SEO signal: when people start searching for you by name, the brand has become a local reference. You are no longer “a dentist”; you are “the practice”.
 
-Uno degli aspetti più gratificanti della nostra gestione è l'analisi delle parole chiave più ricercate. Inizialmente, il volume di ricerca era dominato da termini generici:
+## Why work with specialists on Maps management?
 
-* dentista verona (190 ricerche)
-* studio dentistico verona (54 ricerche)
+Managing a Google Maps profile is more than posting occasionally. It needs data analysis, local SEO, reputation management and the ability to read trends. If you own a shop or a chain, consider these advantages:
 
-Con il consolidamento della presenza online, è apparsa con forza la ricerca per Brand Name (Nome dell'attività).
+* Continuous keyword optimisation to climb local rankings.
+* User-behaviour analysis to turn views into sales.
+* Performance monitoring with transparent reports like the ones above.
 
-Il segnale SEO più forte: Quando gli utenti iniziano a cercarti per nome, significa che il tuo marchio è diventato un punto di riferimento autorevole sul territorio. Non sei più "un dentista", sei "LO studio".
+Moving from views to bookings is a technical and strategic process. We have the skills and the data to show that it works.
 
-## Perché Affidarsi a degli Esperti per la Gestione Maps?
-
-## 
-
-Gestire un profilo Google Maps non significa solo pubblicare un post ogni tanto. Richiede analisi dei dati, ottimizzazione SEO locale, gestione della reputazione e capacità di leggere i trend. Se possiedi un negozio o gestisci una catena di punti vendita, considera questi vantaggi:
-
-* Ottimizzazione costante delle parole chiave per scalare le posizioni.
-* Analisi del comportamento utente per convertire le visualizzazioni in vendite.
-* Monitoraggio delle performance con report trasparenti come quelli mostrati sopra.
-
-Passare dalle semplici "visualizzazioni" alle "prenotazioni" è un processo tecnico e strategico. Noi abbiamo le competenze e i dati per dimostrare che funziona.
-
-Vuoi che la tua attività sia la prima scelta su Google Maps? Contattaci oggi stesso per una consulenza e trasforma la tua presenza locale nella tua risorsa di marketing più potente.
+Want your business to be the first choice on Google Maps? Contact us for a consultation and turn local presence into your strongest marketing asset.

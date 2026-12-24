@@ -1,49 +1,47 @@
 ---
-title: E-commerce e dropshipping
-description: ''
+title: 'E-commerce and dropshipping: lower target CPA to grow profit'
+description: 'Dropshipping case study: shift from ROAS-only thinking to target CPA. Cost per sale fell from about €24 to under €10 while ROAS stayed above 900%.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/11d822686eae58870e41.png
 published: true
 ---
 
-## 
+## How lowering target CPA increased profit: an out-of-the-box case study
 
-## Come Abbassare il CPA Target per Aumentare i Profitti: Un Caso Studio "Out of the Box"
+## Introduction
 
-## Introduzione
-
-Nel mondo dell'e-commerce, si tende a ragionare in termini di revenue e ROAS (Return on Ad Spend), ma non tutti gli e-commerce sono uguali. Questo è particolarmente vero per i modelli di dropshipping, che presentano regole spesso rigide e vincolanti. In questo articolo, vi mostrerò un caso studio che dimostra come abbassare il CPA target (costo per acquisizione) possa fare la differenza per i profitti, andando oltre il concetto tradizionale di ROAS.
+In e-commerce, teams often judge performance by revenue and ROAS (return on ad spend). Not every store works the same way. Dropshipping models are a clear example: the rules are often rigid, and fixed costs change what “good” looks like. This article walks through a real case where lowering target CPA (cost per acquisition) mattered more for profit than chasing ROAS alone.
 
 ![](/analytics4/assets/blog/96c3d8f5d09ec93b600e.png)
 
-## L'importanza della condivisione di informazioni tra cliente e marketer
+## Why sharing information between client and marketer matters
 
-Quando il cliente e il marketer condividono informazioni in modo trasparente e completo, diventa più facile ottenere risultati concreti. Spesso, però, i modelli di business come il dropshipping impongono di affrontare il problema in maniera diversa. In questo caso, il cliente che gestiva un e-commerce non riusciva a ottenere il guadagno desiderato, nonostante l'aumento costante degli acquisti.
+When the client and the marketer share complete, transparent information, concrete results are easier to reach. Business models such as dropshipping often force a different approach. In this case, the e-commerce owner was not earning the profit they wanted, even though purchases kept rising.
 
-### **Il problema iniziale del cliente**
+### **The client’s initial problem**
 
-Dopo alcuni mesi di lavoro con me, il cliente ha iniziato a notare un aumento delle vendite, ma con un problema ricorrente: i margini di guadagno non erano sufficienti. Durante una pausa di tre settimane, il cliente è tornato da me con maggiori dettagli sulla sua situazione, che includevano informazioni cruciali come l'esistenza di costi fissi. Questi dettagli hanno permesso di affrontare il problema in modo più mirato.
+After a few months of work, sales were growing, but margins stayed too thin. After a three-week pause, the client came back with more detail, including a crucial fact: the business had fixed costs. That context made it possible to treat the problem more precisely.
 
-## Strategia: Focus sul CPA Target anziché sul ROAS
+## Strategy: focus on target CPA instead of ROAS
 
-### **Perché il ROAS non era sufficiente**
+### **Why ROAS was not enough**
 
-Il cliente mi ha spiegato che, a causa dei suoi costi fissi, il margine di guadagno poteva aumentare solo se riuscivamo a ridurre il costo delle campagne pubblicitarie. Questo significava che, indipendentemente dal ROAS, il vero fattore discriminante era il costo per acquisizione (CPA).
+The client explained that, because of fixed costs, profit could grow only if campaign costs came down. Regardless of ROAS, the deciding metric was cost per acquisition (CPA).
 
-### **La strategia di riduzione del CPA**
+### **The CPA reduction strategy**
 
-Per raggiungere l'obiettivo, abbiamo deciso di spostare il focus dal ROAS al CPA target, lavorando attivamente per ridurlo. Come potete vedere dal grafico allegato, il CPA target è diminuito nel tempo. Siamo partiti da un costo per vendita di circa 24€, ma oggi siamo riusciti a portarlo sotto i 10€, mantenendo un ROAS superiore al 900%.
+We moved the focus from ROAS to target CPA and worked to reduce it. As the attached chart shows, target CPA fell over time. We started at about €24 per sale and later brought it under €10, while keeping ROAS above 900%.
 
-## Suggerimenti per Marketers e Imprenditori
+## Advice for marketers and founders
 
-### **Ai marketers: chiedete tutte le informazioni possibili**
+### **Marketers: ask for every useful detail**
 
-Il mio consiglio ai marketers è di chiedere sempre al cliente tutte le informazioni, anche quelle che possono sembrare banali. Capire la struttura dei costi fissi o i dettagli del modello di business, come nel caso del dropshipping, può fare la differenza tra una campagna mediocre e una di successo.
+Ask the client for all the information, including details that look trivial. Understanding fixed costs or a dropshipping model can be the difference between an average campaign and a profitable one.
 
-### **Ai titolari di e-commerce: condividete ogni informazione con il vostro marketer**
+### **E-commerce owners: share every detail with your marketer**
 
-Per i titolari di e-commerce, il consiglio è semplice: condividete tutte le informazioni con il vostro marketer. Meno dati avete a disposizione, più è difficile ottimizzare le campagne e raggiungere gli obiettivi di guadagno. Solo con una comunicazione aperta è possibile lavorare verso l'obiettivo comune di aumentare i profitti.
+Share the full picture with your marketer. The less data they have, the harder it is to optimise campaigns and hit profit goals. Open communication is what makes it possible to work toward higher profit together.
 
-## Conclusioni
+## Conclusions
 
-Questo caso studio dimostra che per gli e-commerce con costi fissi, come nel caso del dropshipping, non sempre il ROAS è l'indicatore di performance più importante. Focalizzarsi sul CPA target può portare a risultati più soddisfacenti e margini di guadagno più alti. Ricorda: più informazioni vengono condivise, maggiori sono le probabilità di successo.
+For e-commerce businesses with fixed costs, such as dropshipping, ROAS is not always the most important performance indicator. Focusing on target CPA can produce stronger profit and healthier margins. The more information is shared, the higher the chance of success.

@@ -1,19 +1,20 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="pl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="index,follow">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="index,follow" name="robots"/>
 <title>Google Consent Mode V2: Obowiązkowy przewodnik RODO, GTM i GA4 | Analytics4</title>
-<meta name="description" content="Consent Mode V2 obowiązkowy w UE: 4 parametry (ad_user_data, ad_personalization, ad_storage, analytics_storage), Basic vs Advanced, wdrożenie GTM i modelowanie konwersji.">
-<link rel="canonical" href="https://analytics4.online/Blog/pl/consent-mode-v2/"/>
-<link rel="alternate" hreflang="it" href="https://analytics4.online/Blog/consent-mode-v2/"/>
-<link rel="alternate" hreflang="en" href="https://analytics4.online/Blog/en/consent-mode-v2/"/>
-<link rel="alternate" hreflang="pl" href="https://analytics4.online/Blog/pl/consent-mode-v2/"/>
-<meta property="og:title" content="Google Consent Mode V2: Obowiązkowy przewodnik RODO, GTM i GA4">
-<meta property="og:description" content="4 parametry, Basic vs Advanced i jak wdrożyć Consent Mode V2 z GTM, by nie tracić danych i być zgodnym z RODO.">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://analytics4.online/Blog/pl/consent-mode-v2/">
+<meta content="Consent Mode V2 obowiązkowy w UE: 4 parametry (ad_user_data, ad_personalization, ad_storage, analytics_storage), Basic vs Advanced, wdrożenie GTM i modelowanie konwersji." name="description"/>
+<link href="https://analytics4.online/Blog/pl/consent-mode-v2/" rel="canonical"/>
+
+
+
+<meta content="Google Consent Mode V2: Obowiązkowy przewodnik RODO, GTM i GA4 | Analytics4" property="og:title"/>
+<meta content="Consent Mode V2 obowiązkowy w UE: 4 parametry (ad_user_data, ad_personalization, ad_storage, analytics_storage), Basic vs Advanced, wdrożenie GTM i modelowanie konwersji." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://analytics4.online/Blog/pl/consent-mode-v2/" property="og:url"/>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":"Google Consent Mode V2: Obowiązkowy przewodnik dla zgodności z RODO, GTM i GA4","description":"Przewodnik Consent Mode V2: parametry ad_user_data i ad_personalization, Basic vs Advanced, wdrożenie GTM i Conversion Modeling.","author":{"@type":"Organization","name":"Analytics 4"},"publisher":{"@type":"Organization","name":"Analytics 4","logo":{"@type":"ImageObject","url":"https://analytics4.online/assets/logo-analytics4.png"}},"mainEntityOfPage":"https://analytics4.online/Blog/pl/consent-mode-v2/","datePublished":"2025-09-30","dateModified":"2026-10-16","inLanguage":"pl"}
 </script>
@@ -23,27 +24,27 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0b0b0d;color:#eeeeee;font-family:Arial,sans-serif;line-height:1.7}header{padding:20px 5%;border-bottom:1px solid #333}main{max-width:940px;margin:40px auto;padding:0 22px}a{color:#ff963c}.lang{display:flex;gap:18px;flex-wrap:wrap;margin:24px 0}.lang [aria-current]{font-weight:bold;text-decoration:underline}article img{max-width:100%;height:auto;border-radius:8px;margin:16px 0}article{overflow-wrap:anywhere}article h1{line-height:1.25;font-size:clamp(1.5rem,4vw,2rem);margin-bottom:12px}article h2{margin-top:36px;margin-bottom:12px;font-size:1.35rem;color:#fff}article h3{margin-top:24px;margin-bottom:8px;font-size:1.1rem}.summary{background:#16161a;border:1px solid #333;border-left:4px solid #ff963c;border-radius:10px;padding:18px 20px;margin:24px 0}.summary strong{color:#ff963c}.summary ul{margin:10px 0 0;padding-left:20px}.faq{margin-top:40px;border-top:1px solid #333;padding-top:24px}.faq details{border:1px solid #333;border-radius:10px;padding:14px 16px;margin:12px 0;background:#121216}.faq summary{cursor:pointer;font-weight:700;color:#fff}.faq details p{margin:12px 0 0;color:#ccc}.cta{margin:40px 0;padding:24px;background:#16161a;border-radius:12px;border:1px solid #333;text-align:center}.cta a{display:inline-block;margin:8px;padding:12px 20px;background:#ff963c;color:#111;font-weight:700;border-radius:8px;text-decoration:none}ul{padding-left:22px}
 </style>
-</head>
+<link href="https://analytics4.online/Blog/pl/consent-mode-v2/" hreflang="pl" rel="alternate"/><link href="https://analytics4.online/Blog/consent-mode-v2/" hreflang="it" rel="alternate"/><link href="https://analytics4.online/Blog/en/consent-mode-v2/" hreflang="en" rel="alternate"/><link href="https://analytics4.online/Blog/pl/consent-mode-v2/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <header>
 <a href="../../../">Analytics4</a>
-&nbsp;·&nbsp;
+ · 
 <a href="../../../Blog/">Blog</a>
 </header>
 <main>
 <nav class="lang">
 <a href="../../../Blog/it/">Italiano</a>
 <a href="../../../Blog/en/">English</a>
-<a href="../../../Blog/pl/" aria-current="page">Polski</a>
+<a aria-current="page" href="../../../Blog/pl/">Polski</a>
 </nav>
 <nav class="lang">
 <a href="../../../Blog/consent-mode-v2/">Italiano</a> ·
 <a href="../../../Blog/en/consent-mode-v2/">English</a> ·
-<a href="../../../Blog/pl/consent-mode-v2/" aria-current="page">Polski</a>
+<a aria-current="page" href="../../../Blog/pl/consent-mode-v2/">Polski</a>
 </nav>
 <article>
 <h1>Google Consent Mode V2: Obowiązkowy przewodnik dla zgodności z RODO, GTM i GA4</h1>
-<img alt="Google Consent Mode V2" src="../../../assets/blog/consent-basic-advanced-pl.png" width="800" height="450" loading="eager">
+<img alt="Google Consent Mode V2" height="450" loading="eager" src="../../../assets/blog/consent-basic-advanced-pl.png" width="800"/>
 <div class="summary">
 <strong>W skrócie (30 sekund)</strong>
 <ul>
@@ -57,7 +58,7 @@
 <p>Jeśli zarządzasz stroną internetową lub kampaniami reklamowymi w Europie (EOG/UE), wdrożenie Google <strong>Consent Mode V2</strong> nie jest już opcją — to <strong>fundamentalny wymóg</strong> zgodności prawnej i skuteczności marketingu cyfrowego. Ta wersja jest niezbędna, by prawidłowo korzystać z <a href="https://analytics4.online/google-ads/"><strong>Google Ads</strong></a> (remarketing, bidding) oraz <strong>Google Analytics 4 (GA4)</strong> w świetle RODO i ePrivacy.</p>
 <h2>Obowiązkowe nowości: 4 kluczowe parametry Consent Mode V2</h2>
 <p>Consent Mode V2 wzmacnia zarządzanie zgodą o dwa nowe parametry obok dwóch istniejących. Twoja <strong>Platforma Zarządzania Zgodą (CMP)</strong> musi przekazywać Google cztery stany zgody:</p>
-<p><img alt="Parametry Consent Mode V2" src="../../../assets/blog/2ba537697fd268fc06bb.jpg" loading="lazy"/></p>
+<p><img alt="Parametry Consent Mode V2" loading="lazy" src="../../../assets/blog/2ba537697fd268fc06bb.jpg"/></p>
 <h3>Nowe obowiązkowe parametry (marzec 2024)</h3>
 <ul>
 <li><em>ad_user_data</em> — czy dane osobowe mogą trafiać do Google w celach reklamowych (np. Enhanced Conversions). Stany: <em>granted</em> / <em>denied</em>.</li>
@@ -69,7 +70,7 @@
 <li><em>analytics_storage</em> — przechowywanie na potrzeby analityki (np. czas wizyty w GA4).</li>
 </ul>
 <h2>Basic vs Advanced: różnica dla Twoich danych</h2>
-<p><img alt="Basic vs Advanced Consent Mode" src="../../../assets/blog/b3ebef49d9c2738073a5.png" loading="lazy"/></p>
+<p><img alt="Basic vs Advanced Consent Mode" loading="lazy" src="../../../assets/blog/b3ebef49d9c2738073a5.png"/></p>
 <p><strong>Tryb zaawansowany (Advanced)</strong> jest zdecydowanie rekomendowany przez Google: umożliwia <strong>modelowanie konwersji (Conversion Modeling)</strong>.</p>
 <h3>Jak działa modelowanie danych</h3>
 <p>Gdy użytkownik odmawia zgody, „ping bez ciasteczek” nie zawiera identyfikatorów (np. GCLID). AI Google łączy te anonimowe sygnały z danymi historycznymi i danymi użytkowników ze zgodą, by <strong>oszacować</strong> zachowania i konwersje osób, które odmówiły śledzenia. Efekt: lepsza dokładność GA4 i skuteczność Smart Bidding.</p>

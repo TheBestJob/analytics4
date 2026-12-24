@@ -1,7 +1,7 @@
 ---
 title: 'Analysis of a Google Ads Grant Campaign: Strategy, Patience, and Tangible
   Results'
-description: ''
+description: 'Google Ads Grant case study for nonprofits: up to $10,000/month in ad credits, policy hurdles, A/B testing, and measurable results.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/bb8f0384cbac0c85c8da.png
 published: true

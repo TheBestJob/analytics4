@@ -560,7 +560,7 @@ def layout(title, body, lang, depth):
 <meta charset="utf-8">
 <meta name="viewport"
       content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,follow">
+<meta name="robots" content="index,follow">
 <title>{html.escape(title)} | Analytics4</title>
 
 <style>
