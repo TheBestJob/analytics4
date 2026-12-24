@@ -1,9 +1,12 @@
 ---
 title: 'Google Consent Mode V2: mandatory guide for GDPR, GTM and GA4 compliance'
-description: 'Consent Mode V2 guide: ad_user_data, ad_personalization, ad_storage and analytics_storage, Basic vs Advanced mode, and GTM implementation.'
+description: 'Consent Mode V2 guide: ad_user_data, ad_personalization, ad_storage
+  and analytics_storage, Basic vs Advanced mode, and GTM implementation.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/6d40e9f74e22ea3c5ec2.png
 published: true
+translation_key: consent-mode-v2
+seo_title: 'Google Consent Mode V2: mandatory guide for GDPR, GTM and GA4 compliance'
 ---
 
 If you manage a website or advertising campaigns in Europe (EEA/EU), implementing Google Consent Mode V2 is a fundamental requirement for legal compliance and for effective digital marketing. This updated version is essential to keep using Google services such as [Google Ads](https://analytics4.online/en/google-ads/) (including remarketing and bidding) and Google Analytics 4 (GA4), especially under GDPR and ePrivacy rules.

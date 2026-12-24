@@ -1,9 +1,13 @@
 ---
 title: Dlaczego Twoja firma musi być na mapie?
-description: ''
+description: Google Business Profile i widoczność na Mapach to fundament lokalnego
+  marketingu. Jak profil przekłada się na klientów i co optymalizować.
 date: '2026-01-01'
 image: /analytics4/assets/blog/d4b6077139ba536d8a51.png
 published: true
+translation_key: blog-item-a19dbfd1161f00704fa68e32b1cc29c7
+preserve_html: true
+seo_title: Dlaczego Twoja firma musi być na Mapach Google?
 ---
 
 ## 

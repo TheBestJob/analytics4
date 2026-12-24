@@ -1,10 +1,13 @@
 ---
 title: 'Google Ads e Meta: spreco di soldi o investimento strategico? Analisi reale
   sui percorsi di attribuzione'
-description: ''
+description: 'Analisi reale dei percorsi di conversione: perché spegnere Google Ads
+  e Meta allunga il customer journey e taglia il fatturato.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/3b12586cc19d16b4d424.jpg
 published: true
+translation_key: touchpoint-google-ads-e-meta
+seo_title: 'Google Ads e Meta: touchpoint e attribuzione'
 ---
 
 ## 

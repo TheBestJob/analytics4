@@ -1,9 +1,14 @@
 ---
 title: 'Budget Google Ads: perché i consigli di Google non sempre portano risultati'
-description: ''
+description: 'Case study: budget 500 €/mese in e-commerce di nicchia. Google dice
+  “sufficiente”, il mercato richiede 3–4 mila €. Perché i suggerimenti di budget non
+  bastano.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/999ad9db6bf895da2ab1.png
 published: true
+translation_key: budget-google-ads-ecommerce-quanto-serve
+preserve_html: true
+seo_title: 'Budget Google Ads e-commerce: perché 300–500 € non bastano'
 ---
 
 Quando si avvia una campagna su **[Google Ads](https://analytics4.online/en/google-ads-promotional-offer/)**, una delle prime indicazioni che vengono fornite riguarda il budget consigliato.

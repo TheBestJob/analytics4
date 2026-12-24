@@ -1,9 +1,14 @@
 ---
 title: Massimizza il tuo Successo con Google Ads, Analytics e Merchant Center
-description: ''
+description: 'Zarządzanie Google Ads, Analytics i Merchant Center. Oferta specjalna:
+  wynagrodzenie proporcjonalne do wyników — bez stałych kosztów startowych.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/1e19fb2be54755d08343.jpg
 published: true
+translation_key: offerta-promo-google-ads
+slug: oferta-promo-google-ads
+preserve_html: true
+seo_title: 'Oferta Google Ads: płać tylko % od przychodu z kampanii'
 ---
 
 ## Hai bisogno di un'agenzia di web marketing che gestisca le tue pubblicità su Google?

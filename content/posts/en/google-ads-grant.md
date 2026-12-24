@@ -1,10 +1,14 @@
 ---
 title: 'Analysis of a Google Ads Grant Campaign: Strategy, Patience, and Tangible
   Results'
-description: 'Google Ads Grant case study for nonprofits: up to $10,000/month in ad credits, policy hurdles, A/B testing, and measurable results.'
+description: 'Google Ads Grant case study for nonprofits: up to $10,000/month in ad
+  credits, policy hurdles, A/B testing, and measurable results.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/bb8f0384cbac0c85c8da.png
 published: true
+translation_key: google-ads-grant
+preserve_html: true
+seo_title: 'Google Ads Grant Campaign Analysis: Strategy, Patience & Results'
 ---
 
 ## Google Ads Grant for Non-Profits: A Path with Obstacles that Rewards Patience

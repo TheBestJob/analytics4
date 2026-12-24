@@ -1,10 +1,15 @@
 ---
 title: 'Jak obniżyć docelowy CPA i zwiększyć zyski: studium przypadku dla sukcesu
   w e-commerce i dropshippingu'
-description: ''
+description: 'Case study dropshipping: fokus na CPA target zamiast samego ROAS. CPA
+  z ~24 € poniżej 10 €, ROAS >900%. Dlaczego koszty stałe zmieniają właściwą metrykę
+  w Google Ads.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/11d822686eae58870e41.png
 published: true
+translation_key: ecommerce-dropshipping
+preserve_html: true
+seo_title: 'E-commerce i dropshipping: jak obniżyć CPA i zwiększyć zyski'
 ---
 
 ## Zyski, nie tylko ROAS: klucz do sukcesu w marketingu e-commerce

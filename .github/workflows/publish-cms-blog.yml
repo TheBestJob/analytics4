@@ -5,6 +5,7 @@ on:
     paths:
       - 'content/posts/**'
       - 'cms_blog.py'
+      - 'migrate_blog.py'
       - '.github/workflows/publish-cms-blog.yml'
   workflow_dispatch:
 permissions:
@@ -26,6 +27,58 @@ jobs:
         run: pip install beautifulsoup4 markdown markdownify pyyaml requests
       - name: Generate pages, archives and homepage feeds
         run: python cms_blog.py build
+      - name: Verify generated blog SEO
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          import json, sys
+          errors = []
+          generated = json.loads(Path('content/cms_generated_paths.json').read_text())
+          for rel in generated:
+              path = Path(rel)
+              if not path.exists():
+                  errors.append(f'missing generated file: {rel}')
+                  continue
+              html = path.read_text(encoding='utf-8', errors='replace')
+              if 'http-equiv="refresh"' in html.lower():
+                  continue
+              soup = BeautifulSoup(html, 'html.parser')
+              canon = soup.find('link', rel='canonical')
+              href = canon.get('href', '') if canon else ''
+              if not href.startswith('https://analytics4.online/'):
+                  errors.append(f'{rel}: missing HTTPS canonical')
+              if href.startswith('https://analytics4.online/pl/'):
+                  errors.append(f'{rel}: canonical points to legacy /pl/')
+              desc = soup.find('meta', attrs={'name': 'description'})
+              if path.name == 'index.html' and '/index.html' in rel and rel.count('/') >= 2:
+                  if not desc or not (desc.get('content') or '').strip():
+                      # archives and articles both need a description
+                      if rel not in {'Blog/index.html'}:
+                          errors.append(f'{rel}: missing meta description')
+              if not soup.find('script', attrs={'type': 'application/ld+json'}):
+                  errors.append(f'{rel}: missing JSON-LD')
+              langs = {tag.get('hreflang') for tag in soup.find_all('link', rel='alternate') if tag.get('hreflang')}
+              if 'x-default' not in langs:
+                  errors.append(f'{rel}: missing x-default hreflang')
+              for tag in soup.find_all('link', rel='alternate'):
+                  target = tag.get('href') or ''
+                  if target.startswith('https://analytics4.online/pl/'):
+                      errors.append(f'{rel}: hreflang points to legacy /pl/')
+          maps = Path('Blog/pl/google-maps-case-study-wyniki/index.html')
+          if not maps.exists():
+              errors.append('missing restored page Blog/pl/google-maps-case-study-wyniki/index.html')
+          grant = Path('Blog/en/google-ads-grant/index.html')
+          if grant.exists():
+              text = grant.read_text(encoding='utf-8', errors='replace')
+              if 'FAQPage' not in text and 'class="faq"' not in text:
+                  errors.append('hand-tuned /Blog/en/google-ads-grant/ lost FAQ content')
+          if errors:
+              print('CMS SEO verification failed:')
+              print('\n'.join(errors))
+              sys.exit(1)
+          print('CMS SEO verification passed for', len(generated), 'generated paths')
+          PY
       - name: Commit generated pages
         run: |
           git config user.name "github-actions[bot]"

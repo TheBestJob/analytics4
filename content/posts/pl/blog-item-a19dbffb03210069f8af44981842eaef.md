@@ -4,6 +4,8 @@ description: ''
 date: '2026-01-01'
 image: /analytics4/assets/blog/7d9ba270ebe8ddec4567.png
 published: true
+translation_key: blog-item-a19dbffb03210069f8af44981842eaef
+seo_title: Przekierowanie…
 ---
 
 ## Twoja strona internetowa to Twój najlepszy handlowiec. Czy na pewno zarabia, zamiast odstraszać?

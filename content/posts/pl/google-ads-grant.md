@@ -1,9 +1,13 @@
 ---
 title: 'Analiza kampanii Google Ads Grant: Strategia, cierpliwość i namacalne rezultaty'
-description: ''
+description: 'Case study Google Ads Grant: do 10 000 $/mies. dla organizacji non-profit.
+  Polityki, testy A/B, CPC 6,27 $, 1,45K kliknięć. Strategia i realne wyniki.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/bb8f0384cbac0c85c8da.png
 published: true
+translation_key: google-ads-grant
+preserve_html: true
+seo_title: 'Google Ads Grant: analiza kampanii non-profit'
 ---
 
 ## Google Ads Grant dla organizacji non-profit: Ścieżka z przeszkodami, która wynagradza cierpliwość

@@ -1,9 +1,12 @@
 ---
 title: 'Checkout e-commerce: quale converte di più? Analisi reale sui dati 2024-2025'
-description: ''
+description: 'Analisi checkout: One Step converte il 52% dei carrelli, Hybrid solo
+  l’1,95%. Perché gli step extra fanno perdere vendite.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/bbc5e071636f36ad109b.png
 published: true
+translation_key: checkout-e-commerce
+seo_title: 'Checkout e-commerce: quale converte di più? Dati 2024-2025'
 ---
 
 ## Introduzione

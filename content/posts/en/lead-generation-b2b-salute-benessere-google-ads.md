@@ -1,9 +1,14 @@
 ---
-title: 'B2B lead generation in health and wellness: how to optimise Google Ads for real results'
-description: 'B2B health and wellness case study: portal registrations became primary conversions, CPC fell 40%, and sales rose 83% in five months.'
+title: 'B2B lead generation in health and wellness: how to optimise Google Ads for
+  real results'
+description: 'B2B health and wellness case study: portal registrations became primary
+  conversions, CPC fell 40%, and sales rose 83% in five months.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/6593bed54a55affbcdf6.png
 published: true
+translation_key: lead-generation-b2b-salute-benessere-google-ads
+seo_title: 'B2B lead generation in health and wellness: how to optimise Google Ads
+  for real results'
 ---
 
 In **B2B**, selling niche products — such as solutions for environmental wellbeing — needs extreme precision. **Digital marketing** cannot stop at buying traffic. Many companies waste budget by focusing only on direct sales and ignoring the user journey. This article analyses a real case: how we changed a B2B company’s strategy, treated **user registrations** as valuable conversions, and reduced **CPC (cost per click)** by 40%.

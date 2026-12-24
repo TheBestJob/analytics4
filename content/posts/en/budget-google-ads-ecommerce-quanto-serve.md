@@ -1,9 +1,12 @@
 ---
 title: 'Google Ads budget for e-commerce: why Google’s advice is not always enough'
-description: 'Niche e-commerce case study: a €500/month Google Ads budget looked sufficient in the platform, but the market needed €3,000–€4,000 for stable sales.'
+description: 'Niche e-commerce case study: a €500/month Google Ads budget looked sufficient
+  in the platform, but the market needed €3,000–€4,000 for stable sales.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/999ad9db6bf895da2ab1.png
 published: true
+translation_key: budget-google-ads-ecommerce-quanto-serve
+seo_title: 'Google Ads budget for e-commerce: why Google’s advice is not always enough'
 ---
 
 When a [Google Ads](https://analytics4.online/en/google-ads/) campaign starts, one of the first recommendations is the suggested budget.

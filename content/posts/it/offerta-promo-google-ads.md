@@ -1,9 +1,12 @@
 ---
 title: Massimizza il tuo Successo con Google Ads, Analytics e Merchant Center
-description: ''
+description: Gestione Google Ads, Analytics e Merchant Center con compenso sul fatturato
+  Ads. Nessun costo fisso. Consulenza gratuita.
 date: '2026-01-01'
 image: /analytics4/assets/blog/1e19fb2be54755d08343.jpg
 published: true
+translation_key: offerta-promo-google-ads
+seo_title: 'Offerta Google Ads: paghi il 5% del fatturato'
 ---
 
 ## Hai bisogno di un'agenzia di web marketing che gestisca le tue pubblicità su Google?
