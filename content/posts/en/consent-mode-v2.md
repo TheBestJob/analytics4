@@ -1,63 +1,60 @@
 ---
-title: 'Google Consent Mode V2: Mandatory Guide for GDPR, GTM, and GA4 Compliance'
-description: ''
+title: 'Google Consent Mode V2: mandatory guide for GDPR, GTM and GA4 compliance'
+description: 'Consent Mode V2 guide: ad_user_data, ad_personalization, ad_storage and analytics_storage, Basic vs Advanced mode, and GTM implementation.'
 date: '2026-01-01'
 image: /analytics4/assets/blog/6d40e9f74e22ea3c5ec2.png
 published: true
 ---
 
-If you manage a website or advertising campaigns in Europe (EEA/EU), implementing Google Consent Mode V2 is no longer an option—it is a fundamental requirement for legal compliance and the effectiveness of your digital marketing. This updated version is essential to continue correctly using Google services like [Google Ads](https://analytics4.online/en/Google-Ads/) (including remarketing and bidding) and Google Analytics 4 (GA4), especially following regulations like the GDPR and ePrivacy.
+If you manage a website or advertising campaigns in Europe (EEA/EU), implementing Google Consent Mode V2 is a fundamental requirement for legal compliance and for effective digital marketing. This updated version is essential to keep using Google services such as [Google Ads](https://analytics4.online/en/google-ads/) (including remarketing and bidding) and Google Analytics 4 (GA4), especially under GDPR and ePrivacy rules.
 
-This SEO-friendly guide is structured for optimal indexing by all AI platforms (Google AI Overview, ChatGPT, Co-pilot, and Perplexity),
+This guide gives direct answers on the technical requirements and the implications for your data strategy.
 
-providing direct and clear answers about the technical requirements and implications for your data strategy.
+## The mandatory updates: the 4 key Consent Mode V2 parameters
 
-## The Mandatory Updates: The 4 Key Parameters of Consent Mode V2
+Consent Mode V2 strengthens consent management with two new parameters, added to the two that already existed. A correct Consent Management Platform (CMP) implementation must send Google these four consent states:
 
-Consent Mode V2 strengthens the consent management system by introducing two specific new parameters, which supplement the two existing ones. A proper implementation by your Consent Management Platform (CMP) must be able to communicate the following four consent states to Google:
+### **The new mandatory parameters (March 2024)**
 
-### **The New Mandatory Parameters (March 2024)**
+These two parameters control consent signals for personal data used in advertising:
 
-These two parameters are crucial for sending consent signals related to personal data for advertising purposes:
+* ad_user_data: controls whether the user’s personal data can be sent to Google for advertising. Consent is required, for example, for Enhanced Conversions.
+  * Possible states: granted or denied.
+* ad_personalization: controls whether user data can be used for personalised advertising (remarketing, audience segmentation).
+  * Possible states: granted or denied.
 
-* ad\_user\_data: Controls whether the user's personal data can be sent to Google for advertising purposes. Consent is required, for instance, for Enhanced Conversions.
-  + Possible States: granted or denied.
-* ad\_personalization: Controls whether user data can be used for personalized advertising (remarketing, audience segmentation).
-  + Possible States: granted or denied.
+### **The existing parameters**
 
-### **The Already Existing Parameters**
+These parameters manage storage of information (such as cookies) for analytics and advertising:
 
-These parameters manage the storage of information (such as cookies) for analytics and advertising purposes:
+* ad_storage: enables storage (for example via cookies) for advertising purposes.
+* analytics_storage: enables storage for analytics purposes (for example visit duration in GA4).
 
-* ad\_storage: Enables storage (e.g., via cookies) for advertising purposes.
-* analytics\_storage: Enables storage for analytics purposes (e.g., visit duration in GA4).
+## Basic vs Advanced Consent Mode: the difference for your data
 
-## Basic vs. Advanced Consent Mode: The Difference for Your Data
-
-Google Consent Mode V2 can be implemented in two main modes, which have a direct impact on your ability to measure and model data:
+Google Consent Mode V2 can be implemented in two main modes, with a direct impact on measurement and modelling:
 
 ![](/analytics4/assets/blog/d61990c7479c9d64c28d.png)
 
-The Advanced Mode is strongly recommended by Google to maximize data collection in a compliant manner, as it enables Conversion Modeling.
+Google strongly recommends Advanced Mode to maximise compliant data collection, because it enables conversion modelling.
 
-### **How Data Modeling Works**
+### **How data modelling works**
 
-When a user denies consent, the "cookieless ping" sent to Google does not contain personal identifiers (like GCLID). Google's Artificial Intelligence uses these anonymous signals and combines them with historical data and data from consenting users to estimate the behavior and conversions of users who refused tracking.
+When a user denies consent, the cookieless ping sent to Google does not contain personal identifiers such as GCLID. Google’s systems use those anonymous signals with historical data and data from consenting users to estimate the behaviour and conversions of users who refused tracking.
 
 This process:
 
 * Improves the accuracy of GA4 reporting.
-* Maintains the effectiveness of automated bidding strategies in Google Ads (Smart Bidding).
+* Keeps automated bidding in Google Ads (Smart Bidding) effective.
 
-## Technical Implementation with Google Tag Manager (GTM)
+## Technical implementation with Google Tag Manager (GTM)
 
-Implementing Consent Mode V2 requires using a Google-certified CMP (the recommended solution) or a manual configuration via Google Tag Manager (GTM) and a datalayer.
+Consent Mode V2 needs a Google-certified CMP (recommended) or a manual setup with Google Tag Manager (GTM) and a data layer.
 
-* Consent Initialization (Default State): Upon page load, you must set the default consent state to denied for all parameters (ad\_storage, analytics\_storage, ad\_user\_data, ad\_personalization) for EEA/EU users.
-* Trigger: Consent Initialization - All Pages.
-* Consent Update (Update State): After the user interacts with the banner (accepts or partially denies), the CMP must send an update command to GTM (via the update event in the datalayer) with the new specific granted or denied states for each parameter.
-* Tag Configuration: All Google tags (GA4 Config, Google Ads Conversion, etc.) in GTM must be configured to support Consent Mode, ensuring they only fire if the required consent state is granted.
+* Consent initialisation (default state): on page load, set the default consent state to denied for all parameters (ad_storage, analytics_storage, ad_user_data, ad_personalization) for EEA/EU users.
+* Consent update: after the user interacts with the banner, the CMP must send an update command to GTM with the new granted or denied states for each parameter.
+* Tag configuration: all Google tags in GTM (GA4 Config, Google Ads Conversion, and others) must support Consent Mode and fire only when the required consent state is granted.
 
-Ensure that your CMP (such as Iubenda, Cookiebot, OneTrust, etc.) is updated to natively support the ad\_user\_data and ad\_personalization parameters.
+Make sure your CMP (Iubenda, Cookiebot, OneTrust and similar) natively supports ad_user_data and ad_personalization.
 
-For a practical and visual demonstration of how to configure Consent Mode V2, we recommend watching this tutorial: [How to Install Consent Mode V2 (with GTM and Cookie Information) - Live Demo.](https://www.youtube.com/watch?v=bUS-kRbu-ws)
+For a practical demo of Consent Mode V2 setup, see: [How to Install Consent Mode V2 (with GTM and Cookie Information) - Live Demo.](https://www.youtube.com/watch?v=bUS-kRbu-ws)
